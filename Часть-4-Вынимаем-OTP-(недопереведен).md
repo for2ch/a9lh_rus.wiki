@@ -33,15 +33,15 @@ OTP необходим для использования arm9loaderhax, кото
 ##### Секция I - Подготовка
 
 1. **Самое время использовать [save manager](https://github.com/meladroit/svdt/releases) чтобы забекапить важные сейвы (проделай шаги 10 - 18 и установи [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases) CIA)**
-1. Скопируй `OTPHelper` из архива OTPHelper и `Decrypt9WIP` из архива Decrypt9 в директорию `/3ds/` на карте памяти
-2. Скопируй `PlaiSysUpdater.cia` из архива PlaiSysUpdater, `TinyFormat.cia` из архива TinyFormat и `arm11.bin` с `arm9.bin` из архива OTPHelper в корень SD карты
-3. Скопируй директорию `3DS` из архива с FBI в корень SD карты
-18. Вставь SD карту в консоль, нажми клавишу Start и загрузись в RedNAND.(Если следовал 3 части гайда, то у тебя есть CakesFW)
-11. **Удостоверься, что ты в РедНАНД'е (Если следовал 3 части гайда, то проверь, что на рабочем столе нет "папки" "SysNAND")**
-10. Обнови **RedNAND** до последней версии через настройки (**НЕ ОТКРЫВАЙ ФАЙЛОВЫЙ МЕНЕДЖЕР ИЛИ ПЕРЕЗАГРУЗИШЬСЯ ОБРАТНО В SYSNAND**)
-12. Перезагрузись в SysNAND
-3. **Убедись, что WiFi включен (Что ты не вырубил его в настройках SysNAND), потому что включить его в 2.1 не сможешь**
-2. Зайди в  Homebrew Launcher из SysNAND, используя хак по выбору
+2. Скопируй `OTPHelper` из архива OTPHelper и `Decrypt9WIP` из архива Decrypt9 в директорию `/3ds/` на карте памяти
+3. Скопируй `PlaiSysUpdater.cia` из архива PlaiSysUpdater, `TinyFormat.cia` из архива TinyFormat и `arm11.bin` с `arm9.bin` из архива OTPHelper в корень SD карты
+4. Скопируй директорию `3DS` из архива с FBI в корень SD карты
+5. Вставь SD карту в консоль, нажми клавишу Start и загрузись в RedNAND.(Если следовал 3 части гайда, то у тебя есть CakesFW)
+6. **Удостоверься, что ты в РедНАНД'е (Если следовал 3 части гайда, то проверь, что на рабочем столе нет "папки" "SysNAND")**
+7. Обнови **RedNAND** до последней версии через настройки (**НЕ ОТКРЫВАЙ ФАЙЛОВЫЙ МЕНЕДЖЕР ИЛИ ПЕРЕЗАГРУЗИШЬСЯ ОБРАТНО В SYSNAND**)
+8. Перезагрузись в SysNAND
+9. **Убедись, что WiFi включен (Что ты не вырубил его в настройках SysNAND), потому что включить его в 2.1 не сможешь**
+10. Зайди в  Homebrew Launcher из SysNAND, используя хак по выбору
 11. Открой Decrypt9 **(может потребоваться несколько попыток)**, и перейди в "EmuNAND Options", затем выбери "Health & Safety Dump", чтобы выполнить дамп Health & Safety в `hs.app` **(имя меняется крестовиной)**
 12. Нажми клавишу Select и вставь карту памяти в ПК
 13. Распакуй Universal Inject Generater, и скопируй `hs.app` с карты памяти, а так же `FBI.cia` из соответствующего архива в директорию `input`
@@ -53,47 +53,47 @@ OTP необходим для использования arm9loaderhax, кото
 19. Зайди в Homebrew Launcher из SysNAND
 20. Открой OTPHelper
 21. Перейди в "NAND Backup & Restore"
-19. Забекапь EmuNAND в `emuNAND_original.bin` **(название выбирается крестовиной)**
-19. перейди в "SysNAND options" с главного экрана
-29. Забекапь SysNAND в `sysNAND_original.bin`
-7. Нвжми клавишу Select и вставь карту памяти в свой ПК
-8. Скопируй `sysNAND_original.bin` и `emuNAND_original.bin` в надёжное место, а лучше сразу в несколько **(Обязательно сверь размеры [здесь](https://github.com/Plailect/Guide/wiki/NAND-Size) если не совпадают, делай заново!)**
-9. Delete `emuNAND_original.bin` and `sysNAND_original.bin` from your SD card
-18. Reinsert your SD card into your 3DS, press Start and right at the same time to reboot, then boot your 3DS into RedNAND using any CFW (if you followed Part 3 of this guide, you can do this by launching CakesFW from the HomeBrew Launcher)
-11. Open the eShop at least once to allow it to initialize databases
-19. Launch the Health and Safety Application (which is now FBI) on RedNAND
-20. Navigate to `TinyFormat.cia` and press A to install
-21. Press home to exit FBI, then launch TinyFormat using the home menu icon
-7. Press Y to format **RedNAND**
-8. Reboot back into RedNAND and complete initial setup *without* signing into your Nintendo Network ID
-9. **Repeat steps 29 through 34, this is not optional (in other words, you must TinyFormat your RedNAND twice - if you do not, your device may brick when you downgrade)**
-10. Remove any TWL modifications done to the device or PlaiSysUpdater will throw an error      
-(if you have no idea what this is, don't worry about it; most users will not need to do this)
-11. Open the eShop at least once to allow it to initialize databases
-19. Launch the Health and Safety Application (which is now FBI)
-20. Navigate to `PlaiSysUpdater.cia` and press A to install
+22. Забекапь EmuNAND в `emuNAND_original.bin` **(название выбирается крестовиной)**
+23. перейди в "SysNAND options" с главного экрана
+24. Забекапь SysNAND в `sysNAND_original.bin`
+25. Нвжми клавишу Select и вставь карту памяти в свой ПК
+26. Скопируй `sysNAND_original.bin` и `emuNAND_original.bin` в надёжное место, а лучше сразу в несколько **(Обязательно сверь размеры [здесь](https://github.com/Plailect/Guide/wiki/NAND-Size) если не совпадают, делай заново!)**
+27. Удали `emuNAND_original.bin` и `sysNAND_original.bin` с карты
+28.Вставь карту в приставку и нажми клавишу Start, чтобы перезагрузиться и войди в РедНАНД
+29. Запусти eShop, чтобы инициализировать базу данных
+30. Запусти Health and Safety (которая теперь FBI) в RedNAND
+31. Найди `TinyFormat.cia` и нажми A, чтобы установить
+32. Нажми клавигу home, чтобы выйти из FBI и запусти TinyFormat с рабочего стола
+33. Нажми Y, чтобы форматнуть **RedNAND**
+34. Перезайди в RedNAND и выполни первоначальную настройку *без* логина в Nintendo Network ID
+35. **Повтори шаги 29-34. Это ОБЯЗАТЕЛЬНО! (другими словами, TinyFormat нужно запускать в RedNAND дважды. Иначе можешь словить брик при даунгрейде.)**
+36. Удали любые модификации TWL или PlaiSysUpdater выдаст ошибку      
+(Если не понимаешь, о чём речь, не переживай. Большинству пользователей это не понадобится.)
+37. Запусти eShop, чтобы инициализировать базу данных
+38. Запусти Health and Safety (которая теперь FBI)
+39. Найди `PlaiSysUpdater.cia` и нажми A, чтобы установить
 
 ##### Section II - Downgrading
-26. Reboot into SysNAND, then get into the Homebrew Launcher through the entrypoint of your choice
-27. Open OTPHelper, then go to "NAND Backup and Restore", then select the "EmuNAND Backup" option
-28. Backup your RedNAND to `emuNAND_formatted.bin`
-29. Press Select on the main menu to eject your SD card
-23. Put your SD card in your computer, then copy over `emuNAND_formatted.bin` to a safe folder on your computer
-24. Delete any existing `updates` folder from your SD card root that may be left over from a previous downgrade or update
-25. Copy the `updates` folder from the 2.1.0 firmware zip to the root of your SD card
-27. Reinsert your SD card into your 3DS then press Start and right to reboot into RedNAND
-28. Open PlaiSysUpdater **on RedNAND**
-29. Press X to downgrade RedNAND to 2.1.0
-30. If you encounter an error at any point during the downgrade, restore your RedNAND backup from `emuNAND_formatted.bin` using OTPHelper through the Homebrew Menu on SysNAND. Afterwards, you can retry the downgrade on RedNAND, restoring from backup whenever it fails until it goes through successfully. *This downgrade process can take many many tries in some situations, just keep trying until it works*    
+1. Reboot into SysNAND, then get into the Homebrew Launcher through the entrypoint of your choice
+2. Open OTPHelper, then go to "NAND Backup and Restore", then select the "EmuNAND Backup" option
+3. Backup your RedNAND to `emuNAND_formatted.bin`
+4. Press Select on the main menu to eject your SD card
+5. Put your SD card in your computer, then copy over `emuNAND_formatted.bin` to a safe folder on your computer
+6. Delete any existing `updates` folder from your SD card root that may be left over from a previous downgrade or update
+7. Copy the `updates` folder from the 2.1.0 firmware zip to the root of your SD card
+8. Reinsert your SD card into your 3DS then press Start and right to reboot into RedNAND
+9. Open PlaiSysUpdater **on RedNAND**
+10. Press X to downgrade RedNAND to 2.1.0
+11. If you encounter an error at any point during the downgrade, restore your RedNAND backup from `emuNAND_formatted.bin` using OTPHelper through the Homebrew Menu on SysNAND. Afterwards, you can retry the downgrade on RedNAND, restoring from backup whenever it fails until it goes through successfully. *This downgrade process can take many many tries in some situations, just keep trying until it works*    
 *If, after many tries, you still repeatedly fail, you can try following the instructions [here](https://github.com/Plailect/Guide/wiki/2.1.0-Downgrade-(Repeated-Failure))*
-31. **RedNAND will be bricked by the downgrade on New 3DS (not on Old 3DS), but you will no longer be able to get into it on either since no current CFW can boot a 2.1.0 RedNAND (a black screen when you try to load RedNAND is normal)**
-32. Reboot into SysNAND, then get into the Homebrew Launcher through the entrypoint of your choice
-33. Open OTPHelper
-33. Select "One Click Setup" and confirm. This can take a while.         
+12. **RedNAND will be bricked by the downgrade on New 3DS (not on Old 3DS), but you will no longer be able to get into it on either since no current CFW can boot a 2.1.0 RedNAND (a black screen when you try to load RedNAND is normal)**
+13. Reboot into SysNAND, then get into the Homebrew Launcher through the entrypoint of your choice
+14. Open OTPHelper
+15. Select "One Click Setup" and confirm. This can take a while.         
 **(If this fails or gives you an error do NOT continue or you may BRICK; you should [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_otphelper_verify_fail))**
-35. Cross your fingers
-36. Reboot
-37. If you get a black screen, boot with the SD card remove then reinsert when you see the home menu. If this fails, [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_sys_down)
+16. Cross your fingers
+17. Reboot
+18. If you get a black screen, boot with the SD card remove then reinsert when you see the home menu. If this fails, [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_sys_down)
 
 ##### Section III - Getting the OTP
 
@@ -103,11 +103,11 @@ OTP необходим для использования arm9loaderhax, кото
 2. OTPHelper will launch, then select the "Dump otp.bin (0x100)" option
 3. Press Select on the main menu to eject your SD card
 4. Put your SD card in your computer, then copy over `otp.bin` to a safe folder on your computer.		
-10. Ensure that `otp.bin` is 256 bytes
-11. Backup `otp.bin` to multiple locations (such as online file storage)
+5. Ensure that `otp.bin` is 256 bytes
+6. Backup `otp.bin` to multiple locations (such as online file storage)
 
 ##### Section IV - Restoring the System
-2. Copy your `sysNAND_original.bin` backup from Section I to the root of your SD card
+1. Copy your `sysNAND_original.bin` backup from Section I to the root of your SD card
 2. Reinsert your SD card into your 3DS then press B to return to the main menu
 3. Go to "NAND Backup & Restore"
 4. Restore SysNAND from `sysNAND_original.bin`
