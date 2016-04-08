@@ -32,32 +32,32 @@ OTP необходим для использования arm9loaderhax, кото
 
 ##### Секция I - Подготовка
 
-1. **Right now is a good time to use a [save manager](https://github.com/meladroit/svdt/releases) to backup any saves you care about (do steps 10 - 18 then install the [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases) CIA)**
-1. Copy both the `OTPHelper` folder from the OTPHelper zip and the `Decrypt9WIP` folder from the Decrypt9 zip to the `/3ds/` folder on your SD card
-2. Copy `PlaiSysUpdater.cia` from the PlaiSysUpdater zip, `TinyFormat.cia` from the TinyFormat zip, and `arm11.bin` and `arm9.bin` from the OTPHelper zip to the root of your SD card
-3. Copy and merge the `3DS` folder from the FBI zip to the root of your SD card
-18. Reinsert your SD card into your 3DS, press Start, then boot your 3DS into RedNAND using any CFW (if you followed Part 3 of this guide, you can do this by launching CakesFW from the HomeBrew Launcher)
-11. **MAKE SURE YOU ARE IN RedNAND (IF YOU FOLLOWED PART 3, MAKE SURE THAT YOU DO NOT SEE THE SYSNAND FOLDER)**
-10. Update your **RedNAND** to the latest version using system settings if it is not already (**DO NOT ENTER DATA MANAGEMENT OR EXIT SYSTEM SETTINGS AS THIS WILL REBOOT YOU INTO SYSNAND**)
-12. Reboot into SysNAND
-3. **Make sure your WiFi is on (it has not been disabled from the SysNAND home menu settings), you will not be able to toggle it in 2.1**
-2. Get into the Homebrew Launcher on SysNAND through the entrypoint of your choice
-11. Open Decrypt9 **(This can sometimes take a few tries)**, then go to "EmuNAND Options", then select the "Health & Safety Dump" option to dump Health & Safety to `hs.app` **(you can use Up and Down / Left and Right to change the name)**
-12. Press Select to eject your SD card, then put it in your computer
-13. Extract Universal Inject Generater, then copy both `hs.app` from your SD card and `FBI.cia` from the FBI zip to the `input` folder
-14. Double click `go.bat` *(or  execute `go.sh`with Terminal on Linux / Mac)*
-15. Copy `FBI_inject_with_banner.app` to the root of your SD card and reinsert your SD card into your 3DS
-16. Press B on Decrypt9, then go to "EmuNAND Options" and select the "Health & Safety Inject" option
-17. Press down once to select `FBI_inject_with_banner.app`, then press A to inject
-18. Go to the main menu, then press Start to reboot
-19. Get into the Homebrew Launcher on SysNAND through the entrypoint of your choice
-20. Open OTPHelper
-21. Go to "NAND Backup & Restore"
-19. Backup EmuNAND to `emuNAND_original.bin` **(you can use Up and Down / Left and Right to change the name)**
-19. Go to the SysNAND options menu on the main menu
-29. Backup SysNAND to `sysNAND_original.bin`
-7. Press Select on the main menu to eject your SD card
-8. Put your SD card in your computer, then copy over `sysNAND_original.bin` and `emuNAND_original.bin` to a safe folder on your computer, you will need them later **(Your backups should match one of the sizes on [this](https://github.com/Plailect/Guide/wiki/NAND-Size) page; if they do not, you should delete them and make new ones!)**
+1. **Самое время использовать [save manager](https://github.com/meladroit/svdt/releases) чтобы забекапить важные сейвы (проделай шаги 10 - 18 и установи [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases) CIA)**
+1. Скопируй `OTPHelper` из архива OTPHelper и `Decrypt9WIP` из архива Decrypt9 в директорию `/3ds/` на карте памяти
+2. Скопируй `PlaiSysUpdater.cia` из архива PlaiSysUpdater, `TinyFormat.cia` из архива TinyFormat и `arm11.bin` с `arm9.bin` из архива OTPHelper в корень SD карты
+3. Скопируй директорию `3DS` из архива с FBI в корень SD карты
+18. Вставь SD карту в консоль, нажми клавишу Start и загрузись в RedNAND.(Если следовал 3 части гайда, то у тебя есть CakesFW)
+11. **Удостоверься, что ты в РедНАНД'е (Если следовал 3 части гайда, то проверь, что на рабочем столе нет "папки" "SysNAND")**
+10. Обнови **RedNAND** до последней версии через настройки (**НЕ ОТКРЫВАЙ ФАЙЛОВЫЙ МЕНЕДЖЕР ИЛИ ПЕРЕЗАГРУЗИШЬСЯ ОБРАТНО В SYSNAND**)
+12. Перезагрузись в SysNAND
+3. **Убедись, что WiFi включен (Что ты не вырубил его в настройках SysNAND), потому что включить его в 2.1 не сможешь**
+2. Зайди в  Homebrew Launcher из SysNAND, используя хак по выбору
+11. Открой Decrypt9 **(может потребоваться несколько попыток)**, и перейди в "EmuNAND Options", затем выбери "Health & Safety Dump", чтобы выполнить дамп Health & Safety в `hs.app` **(имя меняется крестовиной)**
+12. Нажми клавишу Select и вставь карту памяти в ПК
+13. Распакуй Universal Inject Generater, и скопируй `hs.app` с карты памяти, а так же `FBI.cia` из соответствующего архива в директорию `input`
+14. Запусти `go.bat` двойным щелчком мыши *(или выполни `go.sh` в терминале Linux / Mac)*
+15. Скопируй `FBI_inject_with_banner.app` в корень карты памяти и вставь её в 3DS
+16. Нажми B в Decrypt9, и переди в "EmuNAND Options", выбери "Health & Safety Inject"
+17. Нажми "вниз" один раз и выбери `FBI_inject_with_banner.app`, нажми A чтобы инжектнуть
+18. Вернись в главное меню и нажми клавишу  Start, чтобы перезагрузить консоль
+19. Зайди в Homebrew Launcher из SysNAND
+20. Открой OTPHelper
+21. Перейди в "NAND Backup & Restore"
+19. Забекапь EmuNAND в `emuNAND_original.bin` **(название выбирается крестовиной)**
+19. перейди в "SysNAND options" с главного экрана
+29. Забекапь SysNAND в `sysNAND_original.bin`
+7. Нвжми клавишу Select и вставь карту памяти в свой ПК
+8. Скопируй `sysNAND_original.bin` и `emuNAND_original.bin` в надёжное место, а лучше сразу в несколько **(Обязательно сверь размеры [здесь](https://github.com/Plailect/Guide/wiki/NAND-Size) если не совпадают, делай заново!)**
 9. Delete `emuNAND_original.bin` and `sysNAND_original.bin` from your SD card
 18. Reinsert your SD card into your 3DS, press Start and right at the same time to reboot, then boot your 3DS into RedNAND using any CFW (if you followed Part 3 of this guide, you can do this by launching CakesFW from the HomeBrew Launcher)
 11. Open the eShop at least once to allow it to initialize databases
