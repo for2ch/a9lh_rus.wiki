@@ -35,27 +35,27 @@ EmuNAND и RedNAND это разные имплементации [одной и
 2. Скопируй диресторию `TinyFormat` из архива TinyFormat в директорию `/3ds/` SD карты
 3. **Полностью скопируй содержимое SD карты, потому что в следующем шаге всё сотрётся!**
 4. Вставь карту в приставку и запусти Homebrew Launcher
-5. Open EmuNAND9 **(This can sometimes take a few tries - if you still can't get it to work after quite a few, you can rerun the downgrade to make sure everything worked properly)**
-6. Select the "Complete RedNAND setup" option
-9. Ignore the `starter.bin` prompt and press A to continue
-9. Confirm and wait for it to finish
-8. Press Select on the main menu to eject your SD card
-9. Put your SD card in your computer, then copy all your files back into it
-10. Reinsert your SD card into your 3DS, then press Start to reboot
-11. Get into the Homebrew Launcher through the entrypoint of your choice
-12. Open CakesFW **(This can sometimes take a few tries)**
-13. Go to "Select Patches"
-14. Activate the "Enable EmuNAND" and "Disable Signature Checks" patches, then press Start to continue
-15. Select "Boot CFW" to enter RedNAND (you must launch CakesFW from the Homebrew Launcher every time you want to boot RedNAND)
-13. If you boot into the home menu, you have successfully launched RedNAND
-16. Reboot into SysNAND and get into the Homebrew Launcher through the entrypoint of your choice (menuhax will always launch the Homebrew Launcher from SysNAND)
-17. Open TinyFormat
-18. Press Y to format your SysNAND (Don't worry, everything is still saved on RedNAND)
-19. Go through initial setup without linking your Nintendo Network ID, you want it to remain linked only to RedNAND to prevent issues
-13. Create a folder named "SysNAND" on the first page of the home menu
-19. Follow Part 1 to reinstall menuhax on SysNAND as the format will have removed it
-14. Boot RedNAND, then change your theme in RedNAND to uninstall menuhax from RedNAND; it can cause problems if you don't and having a different theme on each will help you to tell them apart
-13. **If you see the SysNAND folder, then you are not on RedNAND. DO NOT UPDATE, FIND WHAT WENT WRONG**
-10. Update your **RedNAND** to the latest version using system settings (**Once you exit System Settings / Data Management you will be returned to SysNAND, make sure to enter back into RedNAND before updating!**)
-11. Open the eShop on RedNAND at least once to allow it to initialize databases (you don't need to sign in)
-15. As your 3DS is setup right now, you must launch CakesFW from the Homebrew Launcher every time you want to boot RedNAND; by the end of the guide you will boot into CFW SysNAND by default instead of SysNAND
+5. Открой EmuNAND9 **(Может потребоваться несколько попыток. Если всё равно не работает, вернись к даунгрейду и убедись, что всё прошло успешно)**
+6. Выбери "Complete RedNAND setup"
+9. Проигнорируй строчку о `starter.bin` и нажми A
+9. Подтверди выбор и жди окончания процесса
+8. Нажми клавишу Select, чтобы извлесь карту памяти
+9. Вставь карту в ПК и скопируй на неё всё из 3 шага
+10. Вставь карту в приставку и нажми клавишу Start, чтобы перезагрузить приставку.
+11. Запусти Homebrew Launcher
+12. Открой CakesFW **(возможно, не с первого раза)**
+13. Перейди в "Select Patches"
+14. Включи "Enable EmuNAND" и "Disable Signature Checks", после чего нажми клавишу Start
+15. Выбери "Boot CFW", чтобы оказаться в RedNAND (это нужно делать каждый раз, когда хочешь оказаться в РедНАНД'е)
+13. Если загрузился рабочий стол, то всё отлично, ты в РедНАНД'е
+16. Перезагрузись в СисНАНД и запусти Homebrew Launcher. (Менюхакс всегда заускает его из сиснанда)
+17. Открой TinyFormat
+18. Нажми Y, чтобы форматнуть SysNAND (не переживай, в RedNAND'е останется копия всего)
+19. Пройди первичную установку, не линкуя свой Nintendo Network ID. Чтобы небыло проблем, он должен быть только в РедНАНД'е
+13. Создай на главном экране "папку" "SysNAND"
+19. Выполни 1 пункт инструкции, чтобы заного установить menuhax после формата.
+14. Загрузись в RedNAND и смени тему, заодно удалив из РедНАНД'а менюхакс.
+13. **Если после загрузки ты видишь "папку" "SysNAND", НЕ ОБНОВЛЯЙСЯ! ПРОВЕРЬ, ЧТО НЕ ТАК!**
+10. Обнови свой **RedNAND** через системные настройки (**если выйдешь из настроек или контроля данных, что окажешься в SysNAND, убедись, что ты снова запустил RedNAND перед обновлением!**)
+11. Открой eShop в RedNAND для инициализации базы данных (логиниться необязательно)
+15. На данный момент нужно запускать CakesFW через Homebrew Launcher чтобы зайти в RedNAND; по окончании гайда ты сможешь грузиться в CFW SysNAND по дефолту вместо SysNAND
