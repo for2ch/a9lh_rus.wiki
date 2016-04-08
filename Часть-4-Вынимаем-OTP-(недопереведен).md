@@ -1,36 +1,36 @@
-**If you somehow get yourself stuck on 2.1.0, read all information on [this](https://github.com/Plailect/Guide/wiki/3DS-Stuck-(2.1.0-Without-Functional-Browser)) page before attempting anything. It could save you from a brick!**
+**Если каким-то образом застрял на 2.1.0, прочитай [это](https://github.com/Plailect/Guide/wiki/3DS-Stuck-(2.1.0-Without-Functional-Browser)) прежде чем что=то предпринимать, это может спасти тебя от брика!**
 
-The OTP is a console unique region from which console specific keys seem to be derived, although it is unknown how.
+OTP это область с уникальными для каждой консоли ключами.
 
-The OTP is a requirement to use arm9loaderhax, which gets you, among other things, 100% boot rate, RedNAND boot speed almost as fast as regular sysNAND (using something like CakesFW), and very early Arm9 access. In the future, this will allow for running things like Decrypt9 to unbrick yourself without a hardmod and other awesome tools.
+OTP необходим для использования arm9loaderhax, который обеспечивает 100% загрузку в CFW, скорость загрузки RedNAND, сопоставимую с SysNAND и ранний доступ к ARM9, что позволяет получить доступ к Decrypt9 и раскирпичить консоль без физического вмешательства.
 
-Since version 3.0, the OTP is locked out early in sysNAND boot. There is a New 3DS only exploit that works on 9.6, but it requires extra hardware. The solution we are using is to downgrade RedNAND (to ensure we don't partial downgrade) to 2.1, then flash RedNAND to sysNAND to get the OTP.
+Начиная с версии 3.0, OTP блокируется на ранних стадиях загрузки. Есть эксплоит для ньюшки версии 9.6, но требуется физическое вмешательство в устройство консоли. Вместо этого мы даунгрейдим РедНАНД до версии 2.1 и заменяем им наш СисНАНД.
 
-If you have an existing EmuNAND, you can follow this part without switching to RedNAND by following all RedNAND steps as if they said EmuNAND.
+Если у тебя ЭмуНАНД, то можешь продолжать его использовать, мысленно заменяе РедНАНД в гайде на ЭмуНАНД.
 
-More info [here](https://github.com/Plailect/Guide/wiki/OTP-Info) and [here](https://3dbrew.org/wiki/OTP_Registers).
+Подробнее про OTP можно почитать [здесь](https://github.com/Plailect/Guide/wiki/OTP-Info) and [here](https://3dbrew.org/wiki/OTP_Registers).
 
-**Your RedNAND MUST be the same region as your SysNAND or you will BRICK. If you have changed your RedNAND region, you MUST create a NEW RedNAND or you will BRICK.**
+**Убедись, что РедНАНД одного региона с СисНАНД'ом или получишь кирпич! Если ты менял регион, то придётся делать новый РедНАНД или БРИК!.**
 
-**You MUST downgrade with the correct pack for your console region or you will BRICK.**
+**При даунгрейде не на свой регион/консоль, получишь кирпич!.**
 
-#### What you need
+#### Что понадобится
 
-* A working RedNAND and CFW (you should have gotten this with Part 3)
-* The latest release of [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases)
-* The latest release of [PlaiSysUpdater](https://github.com/Plailect/PlaiSysUpdater/releases/)
-* The latest release of [TinyFormat](https://github.com/javimadgit/TinyFormat/releases)
-* The latest release of [OTPHelper](https://github.com/d0k3/OTPHelper/releases/)
-* The latest release of [FBI](https://github.com/Steveice10/FBI/releases)
-* The latest version of [Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
-* The 2.1.0 firmware zip file for your device and region:
+* Рабочий RedNAND с CFW (Описано в 3 части)
+* Последняя версия [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases)
+* Последняя версия [PlaiSysUpdater](https://github.com/Plailect/PlaiSysUpdater/releases/)
+* Последняя версия [TinyFormat](https://github.com/javimadgit/TinyFormat/releases)
+* Последняя версия [OTPHelper](https://github.com/d0k3/OTPHelper/releases/)
+* Последняя версия [FBI](https://github.com/Steveice10/FBI/releases)
+* Последняя версия [Universal Inject Generator](https://github.com/d0k3/Universal-Inject-Generator/archive/master.zip)
+* Прошивка версии 2.1.0 для твоей консоли и региона:
  +    [New 3DS / Old 3DS or 2DS 2.1.0 - EUR](https://mega.nz/#!MhcxXJKA!xcx62RvFiu7oKzCveqxUlDX1icv9UI-7BB1MoiWfn-Q) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDajdOM1QyQlhjRUk/view?usp=sharing))    
  +    [New 3DS / Old 3DS or 2DS 2.1.0 - JAP](https://mega.nz/#!Ix9Fnb6Q!33ujhZnFLL48aY6mE_jEXuMFtCB7cugdg1eRH1geK94) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDYzBIckVEcW5IcW8/view?usp=sharing))   
  +    [New 3DS / Old 3DS or 2DS 2.1.0 - USA](https://mega.nz/#!EpExwB6K!jfMSznN3_aT14N7LyM_BDBonBQz0mQTs0fx5pURoneU) ([Mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDWWtBODVzQWxpZ3c/view?usp=sharing))    
 
-#### Instructions
+#### Инструкции
 
-##### Section I - Prep Work
+##### Секция I - Подготовка
 
 1. **Right now is a good time to use a [save manager](https://github.com/meladroit/svdt/releases) to backup any saves you care about (do steps 10 - 18 then install the [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases) CIA)**
 1. Copy both the `OTPHelper` folder from the OTPHelper zip and the `Decrypt9WIP` folder from the Decrypt9 zip to the `/3ds/` folder on your SD card
