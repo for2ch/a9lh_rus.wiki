@@ -6,7 +6,7 @@
 
 Даже если версия системы после падения показывает 9.2.0, это не значит, что это так. Нужно запустить утилиту заного и дать ей доустановить файлы. Browserhax должен работать с частичным даунгрейдом, если использовалась рекомендованная версия PlaiSysUpdater.
 
-**Если выберешь файл не свой консоли/региона, получишь КИРПИЧ вместо консоли.**
+**Если выберешь файл не своей консоли/региона, получишь КИРПИЧ вместо консоли.**
 
 #### Что понадобится
 
@@ -31,29 +31,29 @@
 
 **Если у тебя уже версия 9.2.0-20, то продолжай с 18 пункта.**
 
-1. Copy and merge the `3ds` folder from the PlaiSysUpdater zip to root of your SD card
-2. Copy and merge the `3ds` folder from the EmuNAND9 zip to root of your SD card
-2. Delete any existing `updates` folder from your SD card if there is one
-3. Copy the `updates` folder from the 9.2.0 firmware zip to the root of your SD card
-4. Eject your SD card and put it back in your 3DS
-5. Boot into the Homebrew Launcher (if you followed the previous part, you can do this by holding D-Pad down on boot)
-6. Open PlaiSysUpdater
-7. If you do not see the button prompts, power off your 3DS by holding the power button and try again (this can take many tries)
-8. If you see button prompts, proceed
-9. Press Y to downgrade to 9.2.0
-10. Wait; do not touch anything even if it appears to freeze
-10. If, after around 30 seconds, it is still frozen, it is safe to power off and try again
-11. If you get an error before installation, power off your 3DS by holding the power button and try again (this can take many tries)
-12. If you get an error in the middle of installation, follow the instructions in the beginning for partial downgrades
-13. If you freeze on the "Rebooting in 10 seconds" line for longer than 10 seconds, it is safe to power off your 3DS by holding the power button
-14. If you get a black screen after downgrading, [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_sys_down)
-14. When you have booted, change your theme to anything else, then change it back to remove the old menuhax version
-14. Reinstall menuhax using browserhax and the HomeBrew Launcher (you do not need to reconfigure, just press install in menuhax_manager)
-15. Check the system settings, you should be on 9.2.0
-16. Launch the Homebrew Launcher using the entrypoint of your choice (such as menuhax)
-17. Open EmuNAND9 **(This can sometimes take a few tries)**
-18. Go to EmuNAND Manager Options, then backup SysNAND to `sysNAND.bin`
-20. Press Select on the main menu to eject your SD card
-21. Put your SD card in your computer, then copy `sysNAND.bin` to a safe location; make backups in multiple locations; this backup will save you from a brick if anything goes wrong in the future **(Your backup should match one of the sizes on [this](https://github.com/Plailect/Guide/wiki/NAND-Size) page; if it does not, you should delete it and make a new one!)**
-22. You can delete `sysNAND.bin` from your SD card after copying it
-23. Reinsert your SD card into your 3DS, then press Start to reboot⏎   
+1. Скопируй диресторию `3ds` из архива с PlaiSysUpdater в корень SD карты
+2. Скопируй диресторию `3ds` из архива с  EmuNAND9 в корень SD карты
+2. Удали директорию `updates` с карты, если таковая имеется
+3. Скопируй диресторию `updates` из архива с прошивкой версии 9.2.0 в корень SD карты
+4. Извлеки карту и вставь в 3DS
+5. Загрузись в Homebrew Launcher (Если седовал инструкции, то зажми крестовину вниз при запуске)
+6. Открой PlaiSysUpdater
+7. Если на экран не выводятся инструкции, то перезагрузись и пробуй снова(скорее всего, получится не сразу)
+8. Если видишь инструкции, продолжаем
+9. Нажми Y, чтобы даунгрейднуться до 9.2.0 (вот здесь я и словил ошибку 15 раз)
+10. Жди и ничего не тройгай. Даже если кажется, что всё повисло
+10. Если спустя секунд 30 еще висит, можешь перезагрузиться.
+11. Если словил ошибку перед установкой, то перезагружайся и пробуй снова (это надолго)
+12. Если словил ошибку посреди даунгрейда, то следуй инструкциям из начала треда
+13. Если виснет на  "Rebooting in 10 seconds" более 10 секунд, можешь выключить преставку, держа кнопку включения
+14. Если после даунгрейда чёрный экран, [читай troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_sys_down)
+14. После загрузки смени тему, чтобы удалить старый браузерхакс
+14. Переустанови менюхакс через browserhax и the HomeBrew Launcher (конфигурировать заново не придётся)
+15. Проверь версию в настройках. Должна быть 9.2.0
+16. Запусти Homebrew Launcher
+17. Открой EmuNAND9 **(не всегда открывается с первого раза)**
+18. Зайди в EmuNAND Manager Options, и забекапь сисНАНД, нажав на backup SysNAND и выбери `sysNAND.bin`(выбирается крестовиной)
+20. Нажми клавишу Select в главном меню утилиты и извлеки SD карту
+21. Вставь карту в ПК и скопируй `sysNAND.bin` в надёжное место. А лучше в несколько, так как этот файл спасёт теья от брика, если что пойдёт не так. **(Сравни размер файла с [этими](https://github.com/Plailect/Guide/wiki/NAND-Size) если не совпал, делай новый!)**
+22. удали `sysNAND.bin` с карты
+23. Вставь карту в консоль и нажими Start, чтобы перезгрузиться 
