@@ -73,27 +73,27 @@ OTP необходим для использования arm9loaderhax, кото
 38. Запусти Health and Safety (которая теперь FBI)
 39. Найди `PlaiSysUpdater.cia` и нажми A, чтобы установить
 
-##### Section II - Downgrading
-1. Reboot into SysNAND, then get into the Homebrew Launcher through the entrypoint of your choice
-2. Open OTPHelper, then go to "NAND Backup and Restore", then select the "EmuNAND Backup" option
-3. Backup your RedNAND to `emuNAND_formatted.bin`
-4. Press Select on the main menu to eject your SD card
-5. Put your SD card in your computer, then copy over `emuNAND_formatted.bin` to a safe folder on your computer
-6. Delete any existing `updates` folder from your SD card root that may be left over from a previous downgrade or update
-7. Copy the `updates` folder from the 2.1.0 firmware zip to the root of your SD card
-8. Reinsert your SD card into your 3DS then press Start and right to reboot into RedNAND
-9. Open PlaiSysUpdater **on RedNAND**
-10. Press X to downgrade RedNAND to 2.1.0
-11. If you encounter an error at any point during the downgrade, restore your RedNAND backup from `emuNAND_formatted.bin` using OTPHelper through the Homebrew Menu on SysNAND. Afterwards, you can retry the downgrade on RedNAND, restoring from backup whenever it fails until it goes through successfully. *This downgrade process can take many many tries in some situations, just keep trying until it works*    
-*If, after many tries, you still repeatedly fail, you can try following the instructions [here](https://github.com/Plailect/Guide/wiki/2.1.0-Downgrade-(Repeated-Failure))*
-12. **RedNAND will be bricked by the downgrade on New 3DS (not on Old 3DS), but you will no longer be able to get into it on either since no current CFW can boot a 2.1.0 RedNAND (a black screen when you try to load RedNAND is normal)**
-13. Reboot into SysNAND, then get into the Homebrew Launcher through the entrypoint of your choice
-14. Open OTPHelper
-15. Select "One Click Setup" and confirm. This can take a while.         
-**(If this fails or gives you an error do NOT continue or you may BRICK; you should [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_otphelper_verify_fail))**
-16. Cross your fingers
-17. Reboot
-18. If you get a black screen, boot with the SD card remove then reinsert when you see the home menu. If this fails, [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_sys_down)
+##### Секция II - Даунгрейд
+1. Перезагрузись в SysNAND, и зайди в Homebrew Launcher
+2. Открой OTPHelper, перейди в "NAND Backup and Restore", и выбери "EmuNAND Backup"
+3. Забекапь RedNAND в `emuNAND_formatted.bin`
+4. Нажми клавишу Select и вынь карту памяти
+5. Вставь SD карту в ПК, и скопируй `emuNAND_formatted.bin` в надёжное место.
+6. Удали деректорию `updates`, если таковая имеется
+7. Скопируй директорию `updates` из архива с прошивкой версии 2.1.0 в корень SD карты
+8. Вставь карту в консоль и зажми клавиши Start и "вправо" на крестовине, чтобы перезагрузиться в RedNAND
+9. Открой PlaiSysUpdater **в RedNAND**
+10. Нажми X, чтобы сдаунгрейдить RedNAND до версии 2.1.0
+11. Если в любом месте происходят ошибки, восстанови RedNAND из бекапа `emuNAND_formatted.bin`, используя OTPHelper через Homebrew Menu в SysNAND'е. Затем снова пробуй даунгрейд RedNAND. Повторяй, аока не получится. *Может понадобиться много попыток, представь, что это дарксоулс. Пробуй, пока не получится.*    
+*Если не плучается много раз подряд, то попробуй эту [инструкцию](https://github.com/Plailect/Guide/wiki/2.1.0-Downgrade-(Repeated-Failure))*
+12. **После успешного даунгрейда RedNAND ньюшки будет брикнут (на старой всё норм), но это нормально.**
+13. Перезагрузись в  SysNAND, и запусти Homebrew Launcher
+14. Открой OTPHelper
+15. Выбери "One Click Setup" и подтверди выбор. Может занять некоторое время.         
+**(Если выпадает ошибка, ОСТАНОВИСЬ! Или можешь словить брик; Следуй [этой инструкции по troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_otphelper_verify_fail))**
+16. Молись
+17. Перезагружайся
+18. Если видишь чёрный экран, то попробуй загрузиться без карты. Вставишь её, когда увидишь рабочий стол. Можешь попробовать загрузиться с ней до чёрного экрана, потом вынуть её и вставить, когда появится рабочий стол. Если не помогло, то [иди в troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_sys_down)
 
 ##### Секция III - Достаём OTP
 
