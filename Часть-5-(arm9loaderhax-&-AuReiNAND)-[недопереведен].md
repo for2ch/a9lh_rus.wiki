@@ -81,18 +81,18 @@
  + "Show GBA boot screen in patched AGB_FIRM"
 2. Нажми кравишу Start, чтобы сохранить изменения и перезагнузиться
 
-##### Section IV - Enter Decrypt9
+##### Секция IV - Открываем Decrypt9
 
-11. Reboot, then open Decrypt9 from arm9loaderhax by holding Start on boot
+11. Перезагрузись и открой Decrypt9 из arm9loaderhax, зажав Start при запуске
 
-##### Section V - Copying RedNAND data to SysNAND
+##### Секция V - Копируем RedNAND в SysNAND
 
-1. Go to "SysNAND Options"
-1. Go to "SysNAND Backup/Restore..."
-2. Select "NAND Restore **(keep a9lh)**"
-3. Confirm and restore from `emuNAND_original.bin`
+1. Выбери "SysNAND Options"
+1. Выбери "SysNAND Backup/Restore..."
+2. Выбери "NAND Restore **(keep a9lh)**"
+3. Подтверди и восстанови из `emuNAND_original.bin`
 
-##### Section VI - Removing RedNAND from your SD
+##### Секция VI - Удаляем RedNAND с SD карты
 
 2. Press Select on the main menu to eject your SD card
 4. Delete `emuNAND_original.bin` from the root of your SD card
@@ -105,7 +105,7 @@
 6. Press Select on the main menu to eject your SD card
 9. Put your SD card in your computer, then copy all your files back into it
 
-##### Section VII - Finalising setup
+##### Секция VII - Завершение установки
 
 15. From the main menu, go to SysNAND Options, then make a backup of SysNAND to `sysNAND.bin`
 14. Press Select on the main menu to eject your SD card, then put it in your computer
