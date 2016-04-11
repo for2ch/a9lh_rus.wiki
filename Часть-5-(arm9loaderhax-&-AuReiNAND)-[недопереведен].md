@@ -59,27 +59,27 @@
 12. Скопируй `MiniPasta.3dsx` и `MiniPasta.smdh` в `/3ds/` на карте памяти
 2. Скопируй `emuNAND_original.bin`, полученный в Секции I в корень карты памяти
 
-##### Section II - Installing arm9loaderhax
+##### Секция II - Устанавливаем arm9loaderhax
 
 12. Reinsert your SD card into your 3DS, then press Start to reboot
 13. Get into the Homebrew Launcher on SysNAND through the entrypoint of your choice
 13. Launch MiniPasta, which will patch your SysNAND and reboot your device *(if you use menuhax, you should hold your menuhax key while launching MiniPasta to reboot directly into SysNAND Homebrew Launcher)*
 14. Get into the Homebrew Launcher on SysNAND through the entrypoint of your choice
-13. Launch SafeA9LHInstaller
-14. "Exploiting arm9" should be nearly instant, if you get stuck restart and try again
-14. Select Full Install
-15. The installer will now install arm9loaderhax on your device (this is very fast)
-16. Your 3DS should reboot into the AuReiNand menu. If you get a black screen, [follow this troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_sys_a9lh).
+13. Запусти SafeA9LHInstaller
+14. "Exploiting arm9" должна отобратиться практически сразу. Если застрял, пробуй снова
+14. Выбери Full Install
+15. На твою консоль установится arm9loaderhax (это занимает очень мало времени)
+16. Консоль должна загрузиться в AuReiNand menu. Если чёрный экран, [следуй troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_sys_a9lh).
 
-##### Section III - Configuring AuReiNand
+##### Серкция III - Настраиваем AuReiNand
 
-1. Use the A button and the D-Pad to turn on the following:    
+1. Используй крестовину и A, чтобы включить следующие пункты:    
  + "Updated SysNAND mode"
  + "Use pre-patched FIRMs"
  + "Force A9LH detection"
  + "Show current NAND in System Settings"
  + "Show GBA boot screen in patched AGB_FIRM"
-2. Press Start to save and reboot
+2. Нажми кравишу Start, чтобы сохранить изменения и перезагнузиться
 
 ##### Section IV - Enter Decrypt9
 
