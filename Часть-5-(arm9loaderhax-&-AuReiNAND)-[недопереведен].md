@@ -102,21 +102,22 @@
 2. Зажми Y при запуске для входа в EmuNAND9
 4. Перейди в "SD Format Options", и выбери "Format SD..."
 5. Выбирай "Format SD Without EmuNAND"
-6. Нажми Select и извлеки карты памяти
+6. Нажми Select и извлеки карту памяти
 9. Вставь её в ПК и верни на неё все сохранённые файлы
+10. Верни её в консоль
 
 ##### Секция VII - Завершение установки
 
-15. From the main menu, go to SysNAND Options, then make a backup of SysNAND to `sysNAND.bin`
-14. Press Select on the main menu to eject your SD card, then put it in your computer
-17. Rename `sysNAND.bin` to `sysNAND-A9LHAX.bin` and copy it to a safe location on your computer; this is a SysNAND backup containing arm9loaderhax **(Your backup should match one of the sizes on [this](https://github.com/Plailect/Guide/wiki/NAND-Size) page; if it does not, you should delete it and make a new one!)**
-15. Delete `sysNAND-A9LHAX.bin` from your SD card
-7. Reinsert your SD card into your 3DS then press Start to reboot
-6. Update your CFW SysNAND to the latest version using system settings
-8. Open Health and Safety (which is now FBI)
-9. Navigate to `hblauncher_loader.cia` and press A to install
-10. Exit with the home button
-10. Launch the HomeBrew Launcher from the home menu icon at least once to download the payload
+15. С главного меню зайди в SysNAND Options, и сделай бекап SysNAND в `sysNAND.bin`
+14. Нажми Select, перенеси карту в ПК
+17. Переименуй `sysNAND.bin` в `sysNAND-A9LHAX.bin` и скопируй в пару надёжных мест, это дамп СисНАНДа с arm9loaderhax **(Должен совпадать по размерам с [этими](https://github.com/Plailect/Guide/wiki/NAND-Size). Если не совпадает, делай новые!)**
+15. Удали `sysNAND-A9LHAX.bin` с карты
+7. Верни карту в консоль и нажми Start для перезагрузки
+6. Обнови свой CFW SysNAND до последней версии через системные настройки
+8. Открой Health and Safety (который теперь FBI)
+9. Найди `hblauncher_loader.cia` и нажми A для установки
+10. Выйди в главное менюю клавишей Home
+10. Запусти HomeBrew Launcher иконкой с рабочего стола хотя бы раз для первоначальной инициализации
 
 If everything has gone according to plan, arm9loaderhax will be installed to your device, your RedNAND will have been copied to your SysNAND, you will no longer need RedNAND, you will have a CIA installer, and you'll be able to launch the Homebrew Launcher from an icon on your home menu. Your device will now automatically launch into CFW SysNAND.
 
