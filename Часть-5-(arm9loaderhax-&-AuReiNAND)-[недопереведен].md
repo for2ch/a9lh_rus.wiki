@@ -94,16 +94,16 @@
 
 ##### Секция VI - Удаляем RedNAND с SD карты
 
-2. Press Select on the main menu to eject your SD card
-4. Delete `emuNAND_original.bin` from the root of your SD card
-3. **Backup every file on your SD card to a folder on your computer, all files will be deleted in the next step**    
-(if you followed Part 3 of this guide, you can delete the SD card backup from that - this will replace it)
-0. Reinsert your SD card into your 3DS.
-2. Hold Y on boot to launch EmuNAND9
-4. Go to "SD Format Options", then "Format SD..."
-5. Select the "Format SD Without EmuNAND" option
-6. Press Select on the main menu to eject your SD card
-9. Put your SD card in your computer, then copy all your files back into it
+2. Нажми Select и вынь карту памяти
+4. Удали из корня `emuNAND_original.bin`
+3. **Забекапь ВСЕ файлы на карте, так как после следующего шага они все потруться!**    
+(Можешь, кстати, стереть бекап из 3 части гайда, заменив его этим)
+0. Верни карту в консоль.
+2. Зажми Y при запуске для входа в EmuNAND9
+4. Перейди в "SD Format Options", и выбери "Format SD..."
+5. Выбирай "Format SD Without EmuNAND"
+6. Нажми Select и извлеки карты памяти
+9. Вставь её в ПК и верни на неё все сохранённые файлы
 
 ##### Секция VII - Завершение установки
 
@@ -128,4 +128,4 @@ You can now hold Y on boot to launch EmuNAND9, a full featured RedNAND and SD ma
 You can now hold X on boot to launch Uncart, a tool for [converting a physical game cart](https://www.reddit.com/r/3dshacks/comments/40etaz/) to an installable file. (in the linked guide, replace Brahma with arm9loaderhax)      
 You can remove any extra files from the root of the SD card that are not in the image.    
 
-![SD Card](http://i.imgur.com/EfVV0pM.png)
+![SD Карты](http://i.imgur.com/EfVV0pM.png)
