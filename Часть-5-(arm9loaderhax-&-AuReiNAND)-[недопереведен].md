@@ -1,33 +1,15 @@
-This guide will provide you with two options for using Custom Firmware on SysNAND via arm9loaderhax, AuReiNand and CakesFW.
+Финальная часть данного гайда устанавливает arm9loaderhax и настраивает AuReiNand для запуска милисекунды после нажатия кнопки запуска. 
+Это делается SafeA9LHInstaller, написанный [AuroraWright](http://gbatemp.net/members/46970/).
 
-AuReiNand is a more feature rich CFW in addition to being more noob friendly, and is recommended for beginners, while CakesFW is a more complex CFW that is recommended only for advanced users. Otherwise, they perform a similar function and you can use either according to personal preferences.
+Он установит arm9loaderhax версии хакера [Delebile](https://github.com/delebile/arm9loaderhax)
 
-Currently, AuReiNand supports Region Free patches, which enable users to install games from any region without any extra modification or steps, and AGB_FIRM/TWL_FIRM patches, which enable users to use installed GBA games and DSi homebrew without manually patching files.
+**Если у тебя сейчас обновленный SysNAND и CakesFW, но ты хочешь перейди на AuReiNand, то следуй разделу "Подготовку"**
 
-**If you followed an old version of this guide that did not include Updated SysNAND and want to switch to Updated SysNAND + AuReiNand/CakesFW, just restore your SysNAND from a pre-arm9loaderhax SysNAND backup *(such as `sysNAND_original.bin`)* using Decrypt9 and follow all of one of these Parts.**
+Данный гайд использует "обновлённый SysNAND", где мы копируем RedNAND в SysNAND (чтобы сохранить игры и прочее) и устанавливаем arm9loaderhax, чтобы получить постоянный хак в SysNAND и избавиться от необходимости в RedNAND.
 
-**If you currently have Updated SysNAND and want to switch to a different CFW, each link contains instructions for switching to it from the other.**
+Также будет возможность запустить Decrypt9 прямо из arm9loaderhax, позволяя нам анбрикнуть консоль в случае чего.
 
-Use [this](https://github.com/Plailect/Guide/wiki/Part-5-(arm9loaderhax-&-AuReiNand)) link for AuReiNand (recommended for beginners)    
-Use [this](https://github.com/Plailect/Guide/wiki/Part-5-(arm9loaderhax-&-Cakes)) link for CakesFW (recommended for advanced users)
-~/s/g/f/Guide.wiki (master) $ cat Part-5-\(arm9loaderhax-\&-AuReiNAND\).md 
-The final step of this guide is to install arm9loaderhax and setup AuReiNand to run just milliseconds into the boot. This is accomplished by using SafeA9LHInstaller by [AuroraWright](http://gbatemp.net/members/46970/).
-
-This will install [Delebile's Fork](https://github.com/delebile/arm9loaderhax) of arm9loaderhax.
-
-**If you followed an old version of this guide that did not include Updated SysNAND and want to switch to Updated SysNAND + AuReiNand, just restore your SysNAND from a pre-arm9loaderhax SysNAND backup *(such as `sysNAND_original.bin`)* using Decrypt9 and follow all of this Part.**
-
-**If you currently have Updated SysNAND + Cakes and want to switch to Updated SysNAND + AuReiNand, just follow "Preparatory work."**
-
-**If you used an old revision of this page (and already have Updated SysNAND + AuReiNand), you may only have the ability to launch Decrypt9, if you would like to switch to the new method, download the latest AuReiNand version and follow "Preparatory work."**
-
-**If you used an old revision of this page, you may not have AGB_FIRM and TWL_FIRM patching, if you would like to switch to the new method, download the latest firmware bins and copy them to `/aurei/`.**
-
-This guide uses "Updated SysNAND" mode, in which we copy our RedNAND to SysNAND (to keep games and such) and install arm9loaderhax to have permanent SysNAND hax with no RedNAND required at all.
-
-We will also setup the ability to launch Decrypt9 from arm9loaderhax, giving us the ability to unbrick our SysNAND from situations that would normally brick us by restoring from backup.
-
-#### What you need
+#### Что понадобится
 
 * [data_input.zip](https://mega.nz/#!Qkth0BoI!pDgWMamN5cu6HZ91j238MNh7q5ROQKq-a6NLC7Q0dhU) ([зеркало](https://drive.google.com/file/d/0BzPfvjeuhqoDZUVfWkJkYlM1UEU/view?usp=sharing))
 * [payload_input.zip](https://mega.nz/#!YhNRVZAB!Dyx315T174kdy9E3IyOfeXEek-L8262BJnozHHMcez4) ([зеркало](https://drive.google.com/file/d/0BzPfvjeuhqoDRjh1eXZDRmhXWUk/view?usp=sharing))
@@ -51,32 +33,31 @@ We will also setup the ability to launch Decrypt9 from arm9loaderhax, giving us 
     + AuReiNand AGB [firmware bin](https://mega.nz/#!0k8CFZjR!YNWR5KWFfR06vjJDrB6MvbfybK9Q1GsznU3ZhBtMQmY) ([зеркало](https://drive.google.com/open?id=0BzPfvjeuhqoDMGV2T1pxenFwX0U)) zip file
     + AuReiNand TWL [firmware bin](https://mega.nz/#!gol0CA4T!AqWB7iiPgPb-0vcRv5jBZzHD8IK93kzRZeXJzxs-7d8) ([зеркало](https://drive.google.com/open?id=0BzPfvjeuhqoDVi0zOWl4MGhsYms)) zip file
 
-#### Instructions
+#### Инструкции
 
-##### Section I - Preparatory work
-
-2. Delete the `Decrypt9` folder from the root of your SD card if you have one
-3. Copy the `a9lh` folder from `data_input.zip` to the root of your SD Card
-3. Copy and merge the `a9lh` folder from `payload_input.zip` to the root of your SD Card
-4. **Copy your console specific `OTP.bin` (the one you got in Part 4) to the `/a9lh/` folder on the root of your SD card**
-1. Copy and merge the `3ds` folder from the SafeA9LHInstaller zip to the root of your SD card
-2. Copy `SafeA9LHInstaller.dat` from the SafeA9LHInstaller zip to the root of your SD card
-3. Copy `hblauncher_loader.cia` from the `hblauncher_loader` zip to the root of your SD card
-1. Copy `arm9loaderhax.bin` and the `aurei` folder from the AuReiNand zip to the root of your SD card
-4. Create a new folder called `payloads` in the `/aurei/` folder
-7. Copy `Decrypt9WIP.bin` from the Decrypt9WIP zip to the `/aurei/payloads/` folder on your SD card
-5. In the `/aurei/payloads` folder, rename `Decrypt9WIP.bin` to `default.bin`
-1. Copy and merge the `3DS` folder from the EmuNAND9 zip to the root of your SD card
-7. Copy `EmuNAND9.bin` from the EmuNAND9 zip to the `/aurei/payloads/` folder on your SD card
-5. In the `/aurei/payloads` folder, rename `EmuNAND9.bin` to `y.bin`
-7. Copy `Uncart.bin` from the Uncart zip to the `/aurei/payloads/` folder on your SD card
-5. In the `/aurei/payloads` folder, rename `Uncart.bin` to `x.bin`
-1. Copy `slot0x05KeyY.bin`, `slot0x11key96.bin`, `slot0x1BKeyX.bin`, and `slot0x25keyX.bin` to the root of your SD card
-3. Copy `firmware.bin` from the AuReiNand NTR Firmware zip to the `/aurei/` folder on your SD card
-3. Copy `firmware_agb.bin` from the AuReiNand AGB Firmware zip to the `/aurei/` folder on your SD card
-3. Copy `firmware_twl.bin` from the AuReiNand TWL Firmware zip to the `/aurei/` folder on your SD card
-12. Copy `MiniPasta.3dsx` and `MiniPasta.smdh` to the `/3ds/` folder on your SD card
-2. Copy your `emuNAND_original.bin` backups from Section I to the root of your SD card
+##### Секция I - Подготовка
+2. Удали директорию `Decrypt9` с корня SD карты, если таковая имеется
+3. Скопируй директорию `a9lh` из архива `data_input.zip` в корень карты памяти
+3. Скопируй директорию `a9lh` из архива `payload_input.zip` в корень карты памяти
+4. **Скопируй уникальный `OTP.bin` своей консоли (который ты получил в 4 части) в директорию `/a9lh/` в корне карты памяти**
+1. Скопируй директорию `3ds` из архива SafeA9LHInstaller в корень карты памяти
+2. Скопируй `SafeA9LHInstaller.dat` из SafeA9LHInstaller в корень карты памяти
+3. Скопируй `hblauncher_loader.cia` из `hblauncher_loader` в корень карты памяти
+1. Скопируй `arm9loaderhax.bin` и `aurei` из AuReiNand в корень карты памяти
+4. Создай директорию `payloads` в "папке" `/aurei/`
+7. Скопируй `Decrypt9WIP.bin` из архива Decrypt9WIP в `/aurei/payloads/` на карте памяти
+5. В директории `/aurei/payloads` переименуй `Decrypt9WIP.bin` в `default.bin`
+1. Скопируй директорию `3DS` из архива EmuNAND9 в корень карты памяти
+7. Скопируй `EmuNAND9.bin` из архива EmuNAND9 в "папку" `/aurei/payloads/` на карте памяти
+5. В директории `/aurei/payloads` переименуй `EmuNAND9.bin` в `y.bin`
+7. Скопируй `Uncart.bin` из архива Uncart в директорию `/aurei/payloads/` на карте памяти
+5. В директории `/aurei/payloads` переименуй `Uncart.bin` в `x.bin`
+1. Скопируй `slot0x05KeyY.bin`, `slot0x11key96.bin`, `slot0x1BKeyX.bin`, и `slot0x25keyX.bin` в корень карты памяти
+3. Скопируй `firmware.bin` из архива AuReiNand NTR Firmware в `/aurei/` на карте памяти
+3. Скопируй `firmware_agb.bin` из архива AuReiNand AGB Firmware в `/aurei/` на карте памяти
+3. Скопируй`firmware_twl.bin` из архива AuReiNand TWL Firmware в `/aurei/` на карте памяти
+12. Скопируй `MiniPasta.3dsx` и `MiniPasta.smdh` в `/3ds/` на карте памяти
+2. Скопируй `emuNAND_original.bin`, полученный в Секции I в корень карты памяти
 
 ##### Section II - Installing arm9loaderhax
 
