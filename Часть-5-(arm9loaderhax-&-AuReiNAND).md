@@ -119,14 +119,15 @@
 10. Выйди в главное менюю клавишей Home
 10. Запусти HomeBrew Launcher иконкой с рабочего стола хотя бы раз для первоначальной инициализации
 
-If everything has gone according to plan, arm9loaderhax will be installed to your device, your RedNAND will have been copied to your SysNAND, you will no longer need RedNAND, you will have a CIA installer, and you'll be able to launch the Homebrew Launcher from an icon on your home menu. Your device will now automatically launch into CFW SysNAND.
+Если всё прошло как надо, то у тебя arm9loaderhax, модифицированный СисНАНД, установщик CIA и Homebrew Launcher, который запускается как обычная программа. Теперь при запуске ты автоматически попадаешь в модифицированный СисНАНД CFW.
 
-You will no longer be able to boot without the SD card in, that is normal.    
-You will now boot a Custom Firmware based SysNAND by default.    
-You can now hold Select on boot to launch the AuReiNand configuration menu.    
-You can now hold Start on boot to launch Decrypt9, a full featured NAND tool.    
-You can now hold Y on boot to launch EmuNAND9, a full featured RedNAND and SD management tool.    
-You can now hold X on boot to launch Uncart, a tool for [converting a physical game cart](https://www.reddit.com/r/3dshacks/comments/40etaz/) to an installable file. (in the linked guide, replace Brahma with arm9loaderhax)      
-You can remove any extra files from the root of the SD card that are not in the image.    
+Больше нельзя запуститься без SD-карты. Это нормально.
+Теперь ты по дефолту запускаешься в CFW SysNAND.
+Зажми Select при запуске, чтобы попасть в меню SysNAND.
+Зажми Start для запуска Decrypt9 (для работы с НАНДом)
+Зажми Y для запуска EmuNAND9 (для работы с РедНАНДом и картой памяти)
+Зажми X для запуска Uncart (позволяет конвертнуть физический картридж)
+
+Можешь удалить с карты всё, чего нет на пикче.  
 
 ![SD Карты](http://i.imgur.com/EfVV0pM.png)
