@@ -61,10 +61,10 @@
 
 ##### Секция II - Устанавливаем arm9loaderhax
 
-12. Reinsert your SD card into your 3DS, then press Start to reboot
-13. Get into the Homebrew Launcher on SysNAND through the entrypoint of your choice
-13. Launch MiniPasta, which will patch your SysNAND and reboot your device *(if you use menuhax, you should hold your menuhax key while launching MiniPasta to reboot directly into SysNAND Homebrew Launcher)*
-14. Get into the Homebrew Launcher on SysNAND through the entrypoint of your choice
+12. Вставиь карту в приставку и нажми клавишу Start для перезагрузки
+13. Запусти Homebrew Launcher в SysNAND при помищи хака по-выбору
+13. Открой MiniPasta, она пропатчит SysNAND и перезапустит консоль *(Если у тебя менюхакс, то зажми активирующую его кнопку при запуске MiniPasta, чтобы сразу загрузиться в SysNAND'овский Homebrew Launcher)*
+14. Зайди в Launcher из SysNAND при помощи хака по-выбору
 13. Запусти SafeA9LHInstaller
 14. "Exploiting arm9" должна отобратиться практически сразу. Если застрял, пробуй снова
 14. Выбери Full Install
