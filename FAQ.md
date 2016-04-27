@@ -60,4 +60,4 @@
   **A:** До 3 части. Пока компьютер необходим для иньекции FBI в Health & Safety.
 
 + <a name="faq_problem" />**Q:** *АХТУНГ! Что-то пошло не так и я не могу загрузиться...*    
-  **A:** Прочитай [[troubleshooting guide|Troubleshooting]].
+  **A:** Прочитай [Устранение неполадок](https://github.com/for2ch/a9lh_rus/wiki/Устранение-неполадок).
