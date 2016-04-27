@@ -8,5 +8,5 @@
 
 **Если ты уже используешь обновлённый SysNAND, но хочешь перейти на другой CFW, то в каждой инструкции написано, как это сделать.**
 
-Следуй [этой](https://github.com/Plailect/Guide/wiki/Part-5-(arm9loaderhax-&-AuReiNand)) инструкции для AuReiNand (рекомендуется новичкам)    
+Следуй [этой](https://github.com/for2ch/a9lh_rus/wiki/%D0%A7%D0%B0%D1%81%D1%82%D1%8C-5-%28arm9loaderhax-&-AuReiNAND%29) инструкции для Luma3DS (рекомендуется новичкам)    
 Следуй [этой](https://github.com/Plailect/Guide/wiki/Part-5-(arm9loaderhax-&-Cakes)) инструкции для CakesFW (рекомендуется "продвинутым" пользователям)
