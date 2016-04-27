@@ -90,7 +90,7 @@ OTP необходим для использования arm9loaderhax, кото
 13. Перезагрузись в  SysNAND, и запусти Homebrew Launcher
 14. Открой OTPHelper
 15. Выбери "One Click Setup" и подтверди выбор. Может занять некоторое время.         
-**(Если выпадает ошибка, ОСТАНОВИСЬ! Или можешь словить брик; Следуй [этой инструкции по troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_otphelper_verify_fail))**
+**(Если выпадает ошибка, ОСТАНОВИСЬ! Или можешь словить брик; Следуй [OTPHelper не может определить мой NAND](https://github.com//for2ch/a9lh_rus/wiki/Устранение-неполадок))**
 16. Молись
 17. Перезагружайся
 18. Если видишь чёрный экран, то попробуй загрузиться без карты. Вставишь её, когда увидишь рабочий стол. Можешь попробовать загрузиться с ней до чёрного экрана, потом вынуть её и вставить, когда появится рабочий стол. Если не помогло, то [иди в troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_sys_down)
