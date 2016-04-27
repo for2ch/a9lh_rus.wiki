@@ -6,10 +6,14 @@
 
 [Начало]
 
+***
+
 
 [Размер NAND'а](https://github.com/for2ch/a9lh_rus/wiki/Размер-NAND'а)
 
 [Различия меду приставками](https://github.com/Plailect/Guide/wiki/Device-Info)
+
+***
 
 
 [Часть 1 - Homebrew](https://github.com/for2ch/a9lh_rus/wiki/Часть-1---Homebrew)
@@ -22,7 +26,10 @@
 
 [Часть 5 - arm9loaderhax](https://github.com/for2ch/a9lh_rus/wiki/Часть-5---arm9loaderhax)
 
+***
+
 
 [Задонатить автору](https://github.com/for2ch/a9lh_rus/wiki/Задонатить-автору)
 
 [Благодарности](https://github.com/for2ch/a9lh_rus/wiki/Благодарности)
+
