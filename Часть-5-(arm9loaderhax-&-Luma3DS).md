@@ -13,7 +13,7 @@
 
 * [data_input.zip](https://mega.nz/#!Qkth0BoI!pDgWMamN5cu6HZ91j238MNh7q5ROQKq-a6NLC7Q0dhU) ([зеркало](https://drive.google.com/file/d/0BzPfvjeuhqoDZUVfWkJkYlM1UEU/view?usp=sharing))
 * [payload_input.zip](https://mega.nz/#!YhNRVZAB!Dyx315T174kdy9E3IyOfeXEek-L8262BJnozHHMcez4) ([зеркало](https://drive.google.com/file/d/0BzPfvjeuhqoDRjh1eXZDRmhXWUk/view?usp=sharing))
-* [slotkey_input.zip](https://mega.nz/#!R0VQGDLJ!LIUoz_ErqmbXpOO2cBsmyG6KGCgBdR5xjOg7EPci5Ao) ([Зеркало]
+* [slotkey_input.zip](https://mega.nz/#!R0VQGDLJ!LIUoz_ErqmbXpOO2cBsmyG6KGCgBdR5xjOg7EPci5Ao) ([Зеркало](https://drive.google.com/file/d/0BzPfvjeuhqoDN0ZaTjFfQkpNc3M/view))
 * Последняя версия [MiniPasta](https://github.com/d0k3/MiniPasta/releases)
 * Последняя версия  [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases)
 * Последняя версия  [Luma3DS](https://github.com/AuroraWright/AuReiNand/releases)
