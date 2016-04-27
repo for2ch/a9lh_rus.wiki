@@ -13,25 +13,19 @@
 
 * [data_input.zip](https://mega.nz/#!Qkth0BoI!pDgWMamN5cu6HZ91j238MNh7q5ROQKq-a6NLC7Q0dhU) ([зеркало](https://drive.google.com/file/d/0BzPfvjeuhqoDZUVfWkJkYlM1UEU/view?usp=sharing))
 * [payload_input.zip](https://mega.nz/#!YhNRVZAB!Dyx315T174kdy9E3IyOfeXEek-L8262BJnozHHMcez4) ([зеркало](https://drive.google.com/file/d/0BzPfvjeuhqoDRjh1eXZDRmhXWUk/view?usp=sharing))
-* [slot0x05KeyY.bin](https://mega.nz/#!E9VDBApA!QJandFwHWGSGM6SRRwlUodL63ynKrYY9rJp98YXy6Ss) ([зеркало](https://drive.google.com/file/d/0BzPfvjeuhqoDekc3YVVjN3dUTWs/view?usp=sharing))
-* [slot0x11key96.bin](https://mega.nz/#!IgdFVJiK!TTdhiZ25uxoWlciIySVOynTcHCh8Oyp9JQMzu4opPy4) ([зеркало](https://drive.google.com/file/d/0BzPfvjeuhqoDZzB5dUhtMjlfcnc/view?usp=sharing))
-* [slot0x25keyX.bin](https://mega.nz/#!BoFyzbzT!95N9tJXAi8BfPUzlbwuZC8r8S6Sq6oy-UfuAZz3LhHo) ([зеркало](https://drive.google.com/file/d/0BzPfvjeuhqoDZ1VNUHpQd2owUlE/view?usp=sharing))
-* [slot0x1BKeyX.bin](https://mega.nz/#!opEjwCAL!6OryL37QQO_K_1UP6QG9hRnWvsWKiGSJjHXFcCCEaOI) ([зеркало](https://drive.google.com/file/d/0BzPfvjeuhqoDY0RFYm0zdWFUWDQ/view?usp=sharing))
+* [slotkey_input.zip](https://mega.nz/#!R0VQGDLJ!LIUoz_ErqmbXpOO2cBsmyG6KGCgBdR5xjOg7EPci5Ao) ([Зеркало]
 * Последняя версия [MiniPasta](https://github.com/d0k3/MiniPasta/releases)
 * Последняя версия  [hblauncher_loader](https://github.com/yellows8/hblauncher_loader/releases)
-* Последняя версия  [AuReiNand](https://github.com/AuroraWright/AuReiNand/releases)
+* Последняя версия  [Luma3DS](https://github.com/AuroraWright/AuReiNand/releases)
 * Последняя версия  [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases)
 * Последняя версия  [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
 * Последняя версия  [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases)
 * Последняя версия  [Uncart for arm9loaderhax](https://mega.nz/#!R1MFUCBb!s9Nei_EbZsGzAdNaAWB5DGDPuDR72wAUL0sWVqIPOBU) ([зеркало](https://drive.google.com/file/d/0BzPfvjeuhqoDdFhoQWJZZ0dKYnc/view?usp=sharing))
 * *New 3DS:*
-    + AuReiNand NTR [firmware bin](https://mega.nz/#!p0tTDJIQ!aikEtlvB8cjq-aJG9jC6GKx4uvlwN6oI9X2m1OY_ylE) ([зеркало](https://drive.google.com/file/d/0BzPfvjeuhqoDM016eHZBQV95anc/view?usp=sharing)) zip file
-    + AuReiNand AGB [firmware bin](https://mega.nz/#!998DCCqD!lkzeL2FGvP8f2-1vEPwRz71Di2IctcW4bCd6hHzvGQc) ([зеркало](https://drive.google.com/open?id=0BzPfvjeuhqoDLVBXN2ZRbXJpbTg)) zip file
-    + AuReiNand TWL [firmware bin](https://mega.nz/#!1x8WkLCT!Nrcv4gdXLK_a9XoXcQSgFkwynAgmqlSy8sTWKfxxdqM) ([зеркало](https://drive.google.com/open?id=0BzPfvjeuhqoDeEUtN21nX2VtUmM)) zip file
+    + Luma3DS NTR [firmware bin](https://mega.nz/#!p0tTDJIQ!aikEtlvB8cjq-aJG9jC6GKx4uvlwN6oI9X2m1OY_ylE) ([зеркало](https://drive.google.com/file/d/0BzPfvjeuhqoDM016eHZBQV95anc/view?usp=sharing)) zip file
 * *Old 3DS:*
-    + AuReiNand NTR [firmware bin](https://mega.nz/#!04lmVQxD!7IMsl4ChzKhkEaPXhCvEPmbEq_PpD9i06EzrIjtVSIQ) ([зеркало](https://drive.google.com/file/d/0BzPfvjeuhqoDVFhnaVNzMlR4SVk/view?usp=sharing)) zip file
-    + AuReiNand AGB [firmware bin](https://mega.nz/#!0k8CFZjR!YNWR5KWFfR06vjJDrB6MvbfybK9Q1GsznU3ZhBtMQmY) ([зеркало](https://drive.google.com/open?id=0BzPfvjeuhqoDMGV2T1pxenFwX0U)) zip file
-    + AuReiNand TWL [firmware bin](https://mega.nz/#!gol0CA4T!AqWB7iiPgPb-0vcRv5jBZzHD8IK93kzRZeXJzxs-7d8) ([зеркало](https://drive.google.com/open?id=0BzPfvjeuhqoDVi0zOWl4MGhsYms)) zip file
+    + Luma3DS NTR [firmware bin](https://mega.nz/#!04lmVQxD!7IMsl4ChzKhkEaPXhCvEPmbEq_PpD9i06EzrIjtVSIQ) ([зеркало](https://drive.google.com/file/d/0BzPfvjeuhqoDVFhnaVNzMlR4SVk/view?usp=sharing)) zip file
+
 
 #### Инструкции
 
@@ -43,56 +37,47 @@
 1. Скопируй директорию `3ds` из архива SafeA9LHInstaller в корень карты памяти
 2. Скопируй `SafeA9LHInstaller.dat` из SafeA9LHInstaller в корень карты памяти
 3. Скопируй `hblauncher_loader.cia` из `hblauncher_loader` в корень карты памяти
-1. Скопируй `arm9loaderhax.bin` и `aurei` из AuReiNand в корень карты памяти
-4. Создай директорию `payloads` в "папке" `/aurei/`
-7. Скопируй `Decrypt9WIP.bin` из архива Decrypt9WIP в `/aurei/payloads/` на карте памяти
-5. В директории `/aurei/payloads` переименуй `Decrypt9WIP.bin` в `default.bin`
+1. Скопируй `arm9loaderhax.bin` и `luma` из Luma3DS в корень карты памяти
+4. Создай директорию `payloads` в "папке" `/luma/`
+7. Скопируй `Decrypt9WIP.bin` из архива Decrypt9WIP в `/luma/payloads/` на карте памяти
+5. В директории `/luma/payloads` переименуй `Decrypt9WIP.bin` в `default.bin`
 1. Скопируй директорию `3DS` из архива EmuNAND9 в корень карты памяти
-7. Скопируй `EmuNAND9.bin` из архива EmuNAND9 в "папку" `/aurei/payloads/` на карте памяти
-5. В директории `/aurei/payloads` переименуй `EmuNAND9.bin` в `y.bin`
-7. Скопируй `Uncart.bin` из архива Uncart в директорию `/aurei/payloads/` на карте памяти
-5. В директории `/aurei/payloads` переименуй `Uncart.bin` в `x.bin`
-1. Скопируй `slot0x05KeyY.bin`, `slot0x11key96.bin`, `slot0x1BKeyX.bin`, и `slot0x25keyX.bin` в корень карты памяти
-3. Скопируй `firmware.bin` из архива AuReiNand NTR Firmware в `/aurei/` на карте памяти
-3. Скопируй `firmware_agb.bin` из архива AuReiNand AGB Firmware в `/aurei/` на карте памяти
-3. Скопируй`firmware_twl.bin` из архива AuReiNand TWL Firmware в `/aurei/` на карте памяти
-12. Скопируй `MiniPasta.3dsx` и `MiniPasta.smdh` в `/3ds/` на карте памяти
+7. Скопируй `EmuNAND9.bin` из архива EmuNAND9 в "папку" `/luma/payloads/` на карте памяти
+5. В директории `/aurei/payloads` переименуй `EmuNAND9.bin` в `y_EmuNAND9.bin`
+7. Скопируй `Uncart.bin` из архива Uncart в директорию `/luma/payloads/` на карте памяти
+5. В директории `/aurei/payloads` переименуй `Uncart.bin` в `x_Uncart.bin`
+1. Скопируй содерджимое `slotkey_input.zip` в корень карты памяти
+3. Скопируй `firmware.bin` из архива Luma3DS NTR в директорию `/luma/` на карте памяти
 2. Скопируй `emuNAND_original.bin`, полученный в Секции I в корень карты памяти
 
 ##### Секция II - Устанавливаем arm9loaderhax
 
 12. Вставиь карту в приставку и нажми клавишу Start для перезагрузки
-13. Запусти Homebrew Launcher в SysNAND при помищи хака по-выбору
-13. Открой MiniPasta, она пропатчит SysNAND и перезапустит консоль *(Если у тебя менюхакс, то зажми активирующую его кнопку при запуске MiniPasta, чтобы сразу загрузиться в SysNAND'овский Homebrew Launcher)*
-14. Зайди в Launcher из SysNAND при помощи хака по-выбору
+14. Зайди в Homebrew Launcher из SysNAND при помощи хака по-выбору
 13. Запусти SafeA9LHInstaller
 14. "Exploiting arm9" должна отобратиться практически сразу. Если застрял, пробуй снова
 14. Выбери Full Install
 15. На твою консоль установится arm9loaderhax (это занимает очень мало времени)
-16. Консоль должна загрузиться в AuReiNand menu. Если чёрный экран, [следуй troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_sys_a9lh).
+16. Зажми кнопку Select при запуске, чтобы загрузиться в меню намтройки Luma3DS. Если чёрный экран, [следуй troubleshooting guide](https://github.com/Plailect/Guide/wiki/Troubleshooting#ts_sys_a9lh).
 
-##### Серкция III - Настраиваем AuReiNand
+##### Секция III - Настраиваем AuReiNand
 
 1. Используй крестовину и A, чтобы включить следующие пункты:    
- + "Updated SysNAND mode"
- + "Use pre-patched FIRMs"
+ + "SysNAND is updated"
  + "Force A9LH detection"
  + "Show current NAND in System Settings"
  + "Show GBA boot screen in patched AGB_FIRM"
 2. Нажми кравишу Start, чтобы сохранить изменения и перезагнузиться
 
-##### Секция IV - Открываем Decrypt9
+##### Секция IV - Копируем RedNAND в SysNAND
 
-11. Перезагрузись и открой Decrypt9 из arm9loaderhax, зажав Start при запуске
-
-##### Секция V - Копируем RedNAND в SysNAND
-
+1. Перезагрузись и открой Decrypt9 из arm9loaderhax, зажав Start при запуске
 1. Выбери "SysNAND Options"
 1. Выбери "SysNAND Backup/Restore..."
 2. Выбери "NAND Restore **(keep a9lh)**"
 3. Подтверди и восстанови из `emuNAND_original.bin`
 
-##### Секция VI - Удаляем RedNAND с SD карты
+##### Секция V - Удаляем RedNAND с SD карты
 
 2. Нажми Select и вынь карту памяти
 4. Удали из корня `emuNAND_original.bin`
@@ -106,7 +91,7 @@
 9. Вставь её в ПК и верни на неё все сохранённые файлы
 10. Верни её в консоль
 
-##### Секция VII - Завершение установки
+##### Секция VI - Завершение установки
 
 15. С главного меню зайди в SysNAND Options, и сделай бекап SysNAND в `sysNAND.bin`
 14. Нажми Select, перенеси карту в ПК
@@ -130,4 +115,4 @@
 
 Можешь удалить с карты всё, чего нет на пикче.  
 
-![SD Карты](http://i.imgur.com/EfVV0pM.png)
+![SD Карты](https://camo.githubusercontent.com/e6e8e2594d153faa5f1d085d31dbbf988faaf392/687474703a2f2f692e696d6775722e636f6d2f4f786a5843314f2e706e67)
