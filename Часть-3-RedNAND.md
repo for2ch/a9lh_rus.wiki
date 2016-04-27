@@ -18,19 +18,12 @@ EmuNAND и RedNAND это разные имплементации [одной и
 * [slot0x25keyX.bin](https://mega.nz/#!BoFyzbzT!95N9tJXAi8BfPUzlbwuZC8r8S6Sq6oy-UfuAZz3LhHo) ([Зеркало](https://drive.google.com/file/d/0BzPfvjeuhqoDZ1VNUHpQd2owUlE/view?usp=sharing))
 * Последняя версия [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
 * Последняя версия [TinyFormat](https://github.com/javimadgit/TinyFormat/releases)
-* Последняя версия [CakesFW](https://github.com/mid-kid/CakesForeveryWan/releases) (the .zip file)
-* *New 3DS:*
-    + CakesFW [firmware.bin](https://mega.nz/#!1xdnWDjR!dgy0Vs2VjuJsL23axRYIlAKeLctbYzyQBEvVwh6T-Zw) ([Зеркало](https://drive.google.com/open?id=0BzPfvjeuhqoDR3VUY1BQTjloSDA))
-    + CakesFW [firmkey.bin](https://mega.nz/#!VtdAlB7C!w5aZdVoDjaSYSJao0u9a-La6CoY2mWzjLVFzRvT8MmA) ([Зеркало](https://drive.google.com/file/d/0BzPfvjeuhqoDOHlpR2t4S2ZlTlU/view?usp=sharing))
-* *Old 3DS:*
-    + CakesFW [firmware.bin](https://mega.nz/#!5kFDTa6Q!xhiYtPIkXoaRlfp65DmHXjXLFW6_-OWodpUqvOtLGtc) ([Зеркало](https://drive.google.com/file/d/0BzPfvjeuhqoDSW5mOVREcWE0Q2c/view?usp=sharing))
-    + CakesFW [firmkey.bin](https://mega.nz/#!htlGzArZ!AianutIfa4K-WtGfrVZNjDSCL_LaykJwGD20aMxDXtc) ([Зеркало](https://drive.google.com/file/d/0BzPfvjeuhqoDSXRhMlRfNU5OdTA/view?usp=sharing))
+* Последняя версия [Luma3DS](https://github.com/AuroraWright/Luma3DS/releases)
 
 #### Инструкции
 
 1. Скопируй `slot0x11key96.bin` и `slot0x25keyX.bin` в корень SD карты
-2. Скопируй содержимое архива CakesFW в корень SD карты
-3. Скопируй `firmware.bin` и `firmkey.bin` в директорию `Cakes` на SD карте
+2. Скопируй `Luma3DS.dat`, директории `3ds` и `luma` из архива Luma3DS в корень карты памяти
 4. Скопируй диресторию 3ds из архива EmuNAND9  в корень SD карты
 5. Скопируй диресторию `TinyFormat` из архива TinyFormat в директорию `/3ds/` SD карты
 6. **Полностью скопируй содержимое SD карты, потому что в следующем шаге всё сотрётся!**
@@ -43,19 +36,17 @@ EmuNAND и RedNAND это разные имплементации [одной и
 13. Вставь карту в ПК и скопируй на неё всё из 3 шага
 14. Вставь карту в приставку и нажми клавишу Start, чтобы перезагрузить приставку.
 15. Запусти Homebrew Launcher [менюхакс слетел, так что браузерхаксом]
-16. Открой CakesFW **(возможно, не с первого раза)**
-17. Перейди в "Select Patches"
-18. Включи "Enable EmuNAND" и "Disable Signature Checks", после чего нажми клавишу Start
-19. Выбери "Boot CFW", чтобы оказаться в RedNAND (это нужно делать каждый раз, когда хочешь оказаться в РедНАНД'е)
+16. Открой Luma3DS
+17. Выбери "Show current NAND in System Settings"
+18. Зажми клавишу Start, чтобы загрузиться в  RedNAND (это нужно делать каждый раз, когда грузишься в RedNAND)
 20. Если загрузился рабочий стол, то всё отлично, ты в РедНАНД'е
 21. Перезагрузись в СисНАНД и запусти Homebrew Launcher. (Менюхакс всегда заускает его из сиснанда)
 22. Открой TinyFormat
 23. Нажми Y, чтобы форматнуть SysNAND (не переживай, в RedNAND'е останется копия всего)
 24. Пройди первичную установку, не линкуя свой Nintendo Network ID. Чтобы небыло проблем, он должен быть только в РедНАНД'е
-25. Создай на главном экране "папку" "SysNAND"
-26. Выполни 1 пункт инструкции, чтобы заного установить menuhax после формата.
-27. Загрузись в RedNAND и смени тему, заодно удалив из РедНАНД'а менюхакс.
-28. **Если после загрузки ты видишь "папку" "SysNAND", НЕ ОБНОВЛЯЙСЯ! ПРОВЕРЬ, ЧТО НЕ ТАК!**
+25. Снова настрой менюхакс в сиснанде, так как он слетел после формата
+26. Загрузись в RedNAND
+27. Открой системные настройки
+28. **Если перед номером версии нет приставки "Emu" то ты не в  RedNAND. НЕ ОБНОВЛЯЙСЯ, ПРОВЕРЬ, ГДЕ ОШИБКА**
 29. Обнови свой **RedNAND** через системные настройки (**если выйдешь из настроек или контроля данных, что окажешься в SysNAND, убедись, что ты снова запустил RedNAND перед обновлением!**)
-30. Открой eShop в RedNAND для инициализации базы данных (логиниться необязательно)
-31. На данный момент нужно запускать CakesFW через Homebrew Launcher чтобы зайти в RedNAND; по окончании гайда ты сможешь грузиться в CFW SysNAND по дефолту вместо SysNAND
+30. С текущими настройками, каждый раз когда хочешь зайти в RedNAND, придётся запускать Luma3DS из Homebrew Launcher. К концу гайда ты сможешь загружаться прямо в CFW SysNAND вместо обычного сиснанда.
