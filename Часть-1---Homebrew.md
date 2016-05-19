@@ -48,6 +48,7 @@ Browserhax и menuhax были пофикшены в 10.6.0 и больше не
 8. Открой страницу `http://yls8.mtheall.com/3dsbrowserhax_auto.php` или отсканируй QR код на свой консоли. (Если видишь слайдер, то масимально увелись страницу и ткни в правый-верхний угол)
 
 ![browserhax_auto](https://yls8.mtheall.com/3dsbrowserhax_auto_qrcode.png)
+
 9. Ты должен оказаться в homebrew menu
 10. Открой menuhax_manager
 11. Нажми A, чтобы установить менюхакс. Если видишь надпись "Success", можешь проигнорировать все ошибки.
