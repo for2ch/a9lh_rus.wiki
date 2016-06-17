@@ -22,7 +22,7 @@
 
 [Часть 3 - RedNAND](https://github.com/for2ch/a9lh_rus/wiki/Часть-3-RedNAND)
 
-[Часть 4 - Вынимаем OTP](https://github.com/for2ch/a9lh_rus/wiki/Часть-4-Вынимаем-OTP)
+[Часть 4 - Даунгрейд до 2.1.0](https://github.com/for2ch/a9lh_rus/wiki/Часть-4-Даунгрейд-до-2.1.0)
 
 [Часть 5 - arm9loaderhax](https://github.com/for2ch/a9lh_rus/wiki/Часть-5---arm9loaderhax)
 
