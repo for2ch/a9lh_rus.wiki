@@ -20,11 +20,14 @@ Arm9loaderhax запускает `arm9loaderhax.bin` после инициали
 
 После установки arm9loaderhax и настройки Luma3DS с правильными параметрами, мы делаем резервную копию файлов на карте памяти и форматируем её при помощи EmuNAND9, чтобы удалить устаревший RedNAND и освободить место на карте памяти.
 
-During this process, we also setup programs such as **FBI** *(installs CIA formatted games and applications)*, **Luma3DS Updater** *(updates our CFW installation easily)*, **Uncart** *(converts physical cartridge games to digital CIA files)*, **Hourglass9** *(allows us to restore NANDs and such before boot to recover from bricks and do many other miscellaneous functions)*, and **EmuNAND9** *(manages RedNAND installations in addition to several miscellaneous features)*.
+В процессе мы также установим вспомогательные программы, такие как **FBI** *(Устанавливает игры и приложения в формате CIA)*, **Luma3DS Updater** *(обновляет CFW)*, **Uncart** *(конвертирует игры с физических картриджей в формат CIA)*, **Hourglass9** *(позволяет восстановить NAND до загрузки, чтобы восстановиться в случае брика и выполнения других полезных функций)* и **EmuNAND9** *(управляет установкий RedNAND и другими функциями)*.
 
 Screeninit arm9loaderhax payloads turn on the screen before handing control over to arm9loaderhax.bin (making sure it works with all arm9loaderhax.bin files), while noscreeninit arm9loaderhax payloads do not (allowing arm9loaderhax.bin to control things like brightness during boot). You can choose to use either (the guide used to only have screeninit payloads).
 
-#### Do NOT use the original `payload_input.zip` or `data_input.zip` with SafeA9LHInstaller v2 or you will BRICK!
+Screeninit включает экран до передачи управления arm9loaderhax.bin (чтобы он работал с любым пейлоадом). Noscreeninit вариант передаёт управление экраном пейлоаду, позволяя менять яркость при загрузке. Выбири сам, какой тебе нужен. (Примечание переводчика: если будешь использовать Луму, бери без скрининита.)
+
+
+#### Не используй старые `payload_input.zip` или `data_input.zip`, так как они несовместимы с  SafeA9LHInstaller v2 и приведут к БРИКУ!
 
 #### Что понадобится
 
@@ -133,19 +136,19 @@ Screeninit arm9loaderhax payloads turn on the screen before handing control over
 13. Запусти Homebrew Launcher с рабочего стола, чтобы убедитсья, что он работает
 14. Перезагрузись!
 
-If everything has gone according to plan, arm9loaderhax will be installed to your device, your RedNAND will have been copied to your SysNAND, you will no longer need RedNAND, you will have a CIA installer, and you'll be able to launch the Homebrew Launcher from an icon on your home menu. Your device will now automatically launch into CFW SysNAND.
+Если всё прошло как планировалось, то мы получили arm9loaderhax, RedNAND был скопирован в SysNAND и у нас есть установщик CIA. HBL теперь запускается прямо с рабочего стола, а консоль автоматически заходит в CFW SysNAND.
 
-You can now use Luma3DS Updater to update your Luma3DS to the latest version just by opening it and pressing A. *(This is not the same thing as a System Update; it just downloads and extracts the newest Luma3DS files)*
+Luma3DS теперь обновляется кнопкой А в Luma3DS Updater. *(Это не обновление системы. Обновляются только файлы Лумы)*
 
-You will no longer be able to boot without the SD card in, that is normal.    
-You will now boot a Custom Firmware based SysNAND by default.    
-You can now hold Select on boot to launch the Luma3DS configuration menu.    
-You can now hold Start on boot to launch Hourglass9, a full featured NAND tool.    
-You can now hold Y on boot to launch EmuNAND9, a full featured RedNAND and SD management tool.    
-You can now hold X on boot to launch Uncart, a tool for [converting a physical game cart](https://www.reddit.com/r/3dshacks/comments/4hwuhf/) to an installable file.    
+Теперь консоль запускается только с картой памяти.
+Консоль входит в CFW SysNAND при включении.
+Для входа в настройки Лумы нужно зажать Select.
+Для запуска Hourglass9 нужно нажать Start.
+Для запуска EmuNAND9 нужно надать Y.
+Для запуска Uncart нужно надать X.
 
-You can update your arm9loaderhax installation in the future by following the instructions on the [Updating arm9loaderhax](https://github.com/Plailect/Guide/wiki/Updating-arm9loaderhax/) page.
+Обновить arm9loaderhax можно следуя [Updating arm9loaderhax](https://github.com/Plailect/Guide/wiki/Updating-arm9loaderhax/).
 
-You can remove any extra files from the root of the SD card that are not in the image.    
+Все фаилы кроме указанных на картинке можно удалить с карты памяти.
 
 ![SD Card](http://i.imgur.com/TbXejSM.png)
