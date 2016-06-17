@@ -5,10 +5,12 @@ Homebrew Launcher можно запустить различными спосо�
 Если у тебя версия 9.9.0-10.5.0, то следуй каждому пункту.
 
 Если у тебя версия 10.6.0-11.0.0 или браузер версии ниже **-20** (последние 2 цифры в версии прошивки), то придётся несколько отклониться, так как браузерхак на них не работает. *Вместо* 1 Части нужно истользовать
-+ [Ninjhax](http://smealum.github.io/ninjhax2/) (Необходим Cubic Ninja) **(Временно поломан на 11 версии; чинится; Если у тебя хардмод, то к тебе это не относится)**    
-+ [smashbroshax](https://gbatemp.net/threads/397194/) (нужна Super Smash Bros. **Работает только на New 3DS**) 
-+ [oot3dhax](https://github.com/yellows8/oot3dhax) (нужна Ocarina of Time 3D и либо донгл powersaves, либо хакнутая 3DS с HomeBrew Launcher) **(Временно поломан на 11 версии; чинится; Если у тебя хардмод, то к тебе это не относится)**
-+ [supermysterychunkhax](https://smd.salthax.org/) (нужен Pokemon Super Mystery Dungeon и хакнутая 3DS с HomeBrew Launcher)
++ [Ninjhax](http://smealum.github.io/ninjhax2/) (Нужен Cubic Ninja)    
++ [smashbroshax](https://gbatemp.net/threads/397194/) (требует Super Smash Bros. и **работает только на New 3DS**) 
++ [oot3dhax](https://github.com/yellows8/oot3dhax) (понадобится Ocarina of Time 3D и powersaves или доступ ко второй 3DS, на которой есть HBL)       
++ [supermysterychunkhax](https://smd.salthax.org/) (понадобится Pokemon Super Mystery Dungeon и доступ ко второй 3DS, на которой есть HBL)
++ [freakyhax](http://plutooo.github.io/freakyhax/) (понадобится Freakyforms Deluxe)
++ [basehaxx](http://mrnbayoh.github.io/basehaxx/) (Понадобится Pokemon Omega Ruby/Alpha Sapphire ver 1.0/1.4 с возможностью получения секретной базы и доступ ко второй с возможностью получения секретной базы и доступ ко второй DS, на которой есть HBL)
 
 
 **Если у тебя версия 11.0, то тебе необходим хардмод для Части 2.**
