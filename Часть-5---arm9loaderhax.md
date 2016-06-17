@@ -8,17 +8,17 @@
 
 Так же мы получим возможность запускать "пейлоады" из arm9loaderhax, позволяя андрикнуть SysNAND в случае чего.
 
-#### Overview of steps
+#### Обзор шагов
 
-In this section, we will go through the process that all the other steps have led up to: actually installing arm9loaderhax.
+В этой части мы наконец установим arm9loaderhax.
 
-This is nearly the best possible kind of device exploit because it is permanantly installable into the NAND firm partitions, and runs before most of the OS loads, allowing it to not only work on *all* versions once installed, but also protect itself and recover from most situations that would brick a non-a9lhax 3DS such as a nonfunctional home menu or bad title install.
+Это практически лучший вид эксплоита, так как он перманентно устанавливается в firm раздел NAND'а, загрудается до операционной системы, позволяя не только работать на *любой* версии, но и позволяет защитить себя и восстановиться в большинстве ситуаций, которые бы привели к брику без a9lhax'а, вроде нерабочего главного меню или установки плохой системной утилиты.
 
-The file `arm9loaderhax.bin` is what is launched by arm9loaderhax itself after it finishes loading off of NAND, and can be any valid arm9 payload. This file can be replaced at any time, although Luma3DS allows for the launch of other arm9 payloads by holding buttons on boot.
+Arm9loaderhax запускает `arm9loaderhax.bin` после инициализации, который может быть любым arm9 пейлоадом. Его можно заменить в любой момент, хотя Luma3DS позволяет запускать пейлоады комбинацией клавиш.
 
-In this case, we use Luma3DS by [AuroraWright](https://github.com/AuroraWright/) to boot a patched SysNAND directly, allowing us to completely bypass the need for any kind of RedNAND, vastly simplifying the usage of a hacked 3DS in addition to saving SD card space.
+В этом случае мы используем Luma3DS от [AuroraWright](https://github.com/AuroraWright/), чтобы запустить патченый SysNAND и полностью избавиться от необходимости в RedNAND, значительно упрощая использование взломанной консоли и экономя место на карте памяти.
 
-Once arm9loaderhax is installed and Luma3DS is setup with the correct options, we then backup our SD card and format it using EmuNAND9 to remove the now obsolete RedNAND and reclaim the SD card space it previously used.
+После установки arm9loaderhax и настройки Luma3DS с правильными параметрами, мы делаем резервную копию файлов на карте памяти и форматируем её при помощи EmuNAND9, чтобы удалить устаревший RedNAND и освободить место на карте памяти.
 
 During this process, we also setup programs such as **FBI** *(installs CIA formatted games and applications)*, **Luma3DS Updater** *(updates our CFW installation easily)*, **Uncart** *(converts physical cartridge games to digital CIA files)*, **Hourglass9** *(allows us to restore NANDs and such before boot to recover from bricks and do many other miscellaneous functions)*, and **EmuNAND9** *(manages RedNAND installations in addition to several miscellaneous features)*.
 
