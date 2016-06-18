@@ -1,25 +1,25 @@
-[Home](https://github.com/Plailect/Guide/wiki)    
-[FAQ](https://github.com/Plailect/Guide/wiki/FAQ)    
-[Troubleshooting](https://github.com/Plailect/Guide/wiki/Troubleshooting)    
-**[Get Started](https://github.com/Plailect/Guide/wiki/Get-Started)**
+[Home](https://github.com/for2ch/a9lh_rus/wiki)
+[FAQ](https://github.com/for2ch/a9lh_rus/wiki/FAQ)
+[Устранение неполадок](https://github.com/for2ch/a9lh_rus/wiki/Устранение-неполадок)
+**[Начало]()**
 
 
-[OTP Info](https://github.com/Plailect/Guide/wiki/OTP-Info)    
-[NAND Size](https://github.com/Plailect/Guide/wiki/NAND-Size)    
-[Device Info](https://github.com/Plailect/Guide/wiki/Device-Info)    
+[OTP Info]()    
+[Размер NAND](https://github.com/for2ch/a9lh_rus/wiki/Размер-NAND'а)    
+[Различия между консолями](https://github.com/for2ch/a9lh_rus/wiki/Различия-между-консолями)    
 
 
-[Part 1 - Homebrew](https://github.com/Plailect/Guide/wiki/Part-1-(Homebrew))    
-[Part 2 - 9.2.0 Downgrade](https://github.com/Plailect/Guide/wiki/Part-2-(9.2.0-Downgrade))    
-[Part 3 - RedNAND](https://github.com/Plailect/Guide/wiki/Part-3-(RedNAND))    
-[Part 4 - 2.1.0 Downgrade](https://github.com/Plailect/Guide/wiki/Part-4-(2.1.0-Downgrade))    
-[Part 5 - arm9loaderhax](https://github.com/Plailect/Guide/wiki/Part-5-(arm9loaderhax))     
+[Часть 1 - Homebrew](https://github.com/for2ch/a9lh_rus/wiki/Часть-1-(Homebrew))    
+[Part 2 - 9.2.0 даунгрейд](https://github.com/for2ch/a9lh_rus/wiki/Часть-2-(9.2.0-даунгрейд))    
+[Part 3 - RedNAND](https://github.com/for2ch/a9lh_rus/wiki/Часть-3-(RedNAND))    
+[Part 4 - Даунгрейд до 2.1.0](https://github.com/for2ch/a9lh_rus/wiki/Часть-4-(Даунгрейд-до-2.1.0))    
+[Part 5 - arm9loaderhax](https://github.com/for2ch/a9lh_rus/wiki/Часть-5-(arm9loaderhax))     
 
-[9.2.0 Update](https://github.com/Plailect/Guide/wiki/9.2.0-Update)    
-[Region Changing](https://github.com/Plailect/Guide/wiki/Region-Changing)      
-[Hardmod Downgrade](https://github.com/Plailect/Guide/wiki/Hardmod-Downgrade/)    
-[Updating arm9loaderhax](https://github.com/Plailect/Guide/wiki/Updating-arm9loaderhax/)    
+[Обновление до 9.2.0](https://github.com/for2ch/a9lh_rus/wiki/Обновление-до-9.2.0)    
+[Смена региона]()      
+[Даунгрейд с ХардмодомHardmod]()    
+[Обновление arm9loaderhax]()    
 
-[Donations](https://github.com/Plailect/Guide/wiki/Donations)    
-[Credits](https://github.com/Plailect/Guide/wiki/Credits)    
+[Задонатить автору](https://github.com/for2ch/a9lh_rus/wiki/Задонатить-автору)    
+[Благодарности](https://github.com/for2ch/a9lh_rus/wiki/Благодарности)    
 
