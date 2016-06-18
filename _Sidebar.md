@@ -1,7 +1,7 @@
 [Home](https://github.com/for2ch/a9lh_rus/wiki)
 [FAQ](https://github.com/for2ch/a9lh_rus/wiki/FAQ)
 [Устранение неполадок](https://github.com/for2ch/a9lh_rus/wiki/Устранение-неполадок)
-**[Начало]()**
+[Начало]()
 
 
 [OTP Info]()    
