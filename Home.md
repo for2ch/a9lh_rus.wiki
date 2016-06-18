@@ -1,4 +1,4 @@
-##[AGE (a9lh guide enhancement)](http://bob.me.tz/age/)
+##[AGE (a9lh guide enhancement)](http://bob.me.tz/age/) (Расширение для браузера, которое упрощает процесс)
 
 [Pour visiter ce tutoriel en franГ§ais, cliquez ici (traduit par Ginkyway).](https://github.com/Ginkyway/Guide/wiki/Accueil)    
 [Para visitar este tutorial en EspaГ±ol, pulsa aquГ­ (traducido por egarrote).](http://www.elotrolado.net/hilo_mega-tuto-instalar-arm9loaderhax-y-AuReiNand_2162112)    
