@@ -11,7 +11,7 @@
 
 [Размер NAND'а](https://github.com/for2ch/a9lh_rus/wiki/Размер-NAND'а)
 
-[Различия меду приставками](https://github.com/Plailect/Guide/wiki/Device-Info)
+[Различия меду консолями](https://github.com/for2ch/a9lh_rus/wiki/Различия-между-консолями)
 
 ***
 
