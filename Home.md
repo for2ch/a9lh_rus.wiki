@@ -3,7 +3,7 @@
 [Pour visiter ce tutoriel en franГ§ais, cliquez ici (traduit par Ginkyway).](https://github.com/Ginkyway/Guide/wiki/Accueil)    
 [Para visitar este tutorial em portuguГЄs, clique aqui (traduzido por HenryLeon e asaver).](https://github.com/HenryLeonheart/Guide_Portuguese/wiki)     
 [FГјr den Deutschen Guide klickt hier (Гњbersetzt von Konsolenumbau.Expert).](https://github.com/KonsoleHL/Guide/wiki)    
-[е¦‚йњЂжџҐзњ‹жњ¬ж•™зЁ‹зљ„дё­ж–‡з‰€пјЊиЇ·з‚№е‡»иї™й‡Њпј€з”±majia67зї»иЇ‘пј‰](
+[如需查看本教程的中文版，请点击这里（由majia67翻译）](
 https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/)
 
 #### Перед началом настоятельно рекомендуется прочитать все вводные страницы
