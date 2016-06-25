@@ -2,7 +2,7 @@
 [FAQ](https://github.com/for2ch/a9lh_rus/wiki/FAQ)
 [Устранение неполадок](https://github.com/for2ch/a9lh_rus/wiki/Устранение-неполадок)
 **[Начало](https://github.com/for2ch/a9lh_rus/wiki/Начало)**
-
+___________________________________________________________
 
 [OTP Info](https://github.com/for2ch/a9lh_rus/wiki/OTP-Info)    
 [Размер NAND](https://github.com/for2ch/a9lh_rus/wiki/Размер-NAND'а)    
