@@ -17,7 +17,7 @@
 
 [Обновление до 9.2.0](https://github.com/for2ch/a9lh_rus/wiki/Обновление-до-9.2.0)    
 [Смена региона]()      
-[Даунгрейд с Хардмодом]()    
+[Даунгрейд с Хардмодом](https://github.com/for2ch/a9lh_rus/wiki/Даунгрейд-с-Хардмоном)    
 [Обновление arm9loaderhax](https://github.com/for2ch/a9lh_rus/wiki/Обновление-arm9loaderhax)    
 
 [Задонатить автору](https://github.com/for2ch/a9lh_rus/wiki/Задонатить-автору)    
