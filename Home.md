@@ -1,14 +1,10 @@
 ##[AGE (a9lh guide enhancement)](http://bob.me.tz/age/) (Расширение для браузера, которое упрощает процесс)
 
 [Pour visiter ce tutoriel en franГ§ais, cliquez ici (traduit par Ginkyway).](https://github.com/Ginkyway/Guide/wiki/Accueil)    
-[Para visitar este tutorial en EspaГ±ol, pulsa aquГ­ (traducido por egarrote).](http://www.elotrolado.net/hilo_mega-tuto-instalar-arm9loaderhax-y-AuReiNand_2162112)    
-[Para visitar este tutorial em portuguГЄs, clique aqui (traduzido por HenryLeon e asaver).](https://github.com/HenryLeonheart/Guide_Portuguese/wiki)    
-[~~Para visitar este tutorial em PortuguГЄs Brasileiro, clique aqui (traduzido por Haagenti).~~](https://github.com/Haagenti/Guide-pt_BR/wiki)    
+[Para visitar este tutorial em portuguГЄs, clique aqui (traduzido por HenryLeon e asaver).](https://github.com/HenryLeonheart/Guide_Portuguese/wiki)     
 [FГјr den Deutschen Guide klickt hier (Гњbersetzt von Konsolenumbau.Expert).](https://github.com/KonsoleHL/Guide/wiki)    
-[如需查看本教程的中文版，请点击这里（由majia67翻译](
+[е¦‚йњЂжџҐзњ‹жњ¬ж•™зЁ‹зљ„дё­ж–‡з‰€пјЊиЇ·з‚№е‡»иї™й‡Њпј€з”±majia67зї»иЇ‘пј‰](
 https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/)
-
-**Перечёркнутые переводы устарели и приведут к БРИКУ, если следовать им**
 
 #### Перед началом настоятельно рекомендуется прочитать все вводные страницы
 
