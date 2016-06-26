@@ -1,6 +1,7 @@
 ##[AGE (a9lh guide enhancement)](http://bob.me.tz/age/) (Расширение для браузера, которое упрощает процесс)
 
 [For the original guide, click here.](https://github.com/KonsoleHl/Guide/wiki)
+
 [Pour visiter ce tutoriel en français, cliquez ici (traduit par Ginkyway).](https://github.com/Ginkyway/Guide/wiki/Accueil)    
 [Para visitar este tutorial em português, clique aqui (traduzido por HenryLeon e asaver).](https://github.com/HenryLeonheart/Guide_Portuguese/wiki)     
 [Für den Deutschen Guide klickt hier (Übersetzt von Konsolenumbau.Expert).](https://github.com/KonsoleHL/Guide/wiki)    
