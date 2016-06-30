@@ -68,7 +68,7 @@ Screeninit включает экран до передачи управлени�
 16. **В директории `/luma/payloads` переименуй `arm9loaderhax.bin` в `x_Uncart.bin`**
 17. Скопируй `aeskeydb.bin` в корень карты памяти
 18. Скопируй `firmware.bin` из архива Luma3DS NTR Firmwareв директорию `/luma/` на карте памяти
-19. Скопируй `emuNAND_original.bin` и `emuNAND_original.bin.sha` из Секции 1 Части 4 в корень карты памяти
+19. Скопируй `emuNAND_original.bin` и `emuNAND_original.bin.sha` из Секции II Части 4 в корень карты памяти
 
 ##### Секция II - Устанавливаем arm9loaderhax
 
