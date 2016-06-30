@@ -20,9 +20,7 @@ Arm9loaderhax запускает `arm9loaderhax.bin` после инициали
 
 После установки arm9loaderhax и настройки Luma3DS с правильными параметрами, мы делаем резервную копию файлов на карте памяти и форматируем её при помощи EmuNAND9, чтобы удалить устаревший RedNAND и освободить место на карте памяти.
 
-В процессе мы также установим вспомогательные программы, такие как **FBI** *(Устанавливает игры и приложения в формате CIA)*, **Luma3DS Updater** *(обновляет CFW)*, **Uncart** *(конвертирует игры с физических картриджей в формат CIA)*, **Hourglass9** *(позволяет восстановить NAND до загрузки, чтобы восстановиться в случае брика и выполнения других полезных функций)* и **EmuNAND9** *(управляет установкий RedNAND и другими функциями)*.
-
-Screeninit arm9loaderhax payloads turn on the screen before handing control over to arm9loaderhax.bin (making sure it works with all arm9loaderhax.bin files), while noscreeninit arm9loaderhax payloads do not (allowing arm9loaderhax.bin to control things like brightness during boot). You can choose to use either (the guide used to only have screeninit payloads).
+В процессе мы также установим вспомогательные программы, такие как **FBI** *(Устанавливает игры и приложения в формате CIA)*, **Luma3DS Updater** *(обновляет CFW)*, **Decrypt9** *(NAND + decryption утилита, которая так же конвертирует игры с физических картриджей в формат CIA)*, **Hourglass9** *(позволяет восстановить NAND до загрузки, чтобы восстановиться в случае брика и выполнения других полезных функций)* и **EmuNAND9** *(управляет установкий RedNAND и другими функциями)*.
 
 Screeninit включает экран до передачи управления arm9loaderhax.bin (чтобы он работал с любым пейлоадом). Noscreeninit вариант передаёт управление экраном пейлоаду, позволяя менять яркость при загрузке. Выбири сам, какой тебе нужен. (Примечание переводчика: если будешь использовать Луму, бери без скрининита.)
 
@@ -39,12 +37,13 @@ Screeninit включает экран до передачи управлени�
 * Последняя версия [Luma3DS](https://github.com/AuroraWright/Luma3DS/releases)
 * Последняя версия [Hourglass9](https://github.com/d0k3/Hourglass9/releases)
 * Последняя версия [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
-* Последняя версия [Uncart for arm9loaderhax](https://github.com/AuroraWright/uncart/releases)
+* Последняя версия [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases)
 * Последняя версия [Luma3DS Updater](https://github.com/Hamcha/lumaupdate/releases)
 * *New 3DS:*
     + Luma3DS NTR [firmware bin](https://mega.nz/#!p0tTDJIQ!aikEtlvB8cjq-aJG9jC6GKx4uvlwN6oI9X2m1OY_ylE) ([Зеркало](https://drive.google.com/file/d/0BzPfvjeuhqoDM016eHZBQV95anc/view?usp=sharing)) zip file
 * *Old 3DS:*
     + Luma3DS NTR [firmware bin](https://mega.nz/#!04lmVQxD!7IMsl4ChzKhkEaPXhCvEPmbEq_PpD9i06EzrIjtVSIQ) ([Зеркало](https://drive.google.com/file/d/0BzPfvjeuhqoDVFhnaVNzMlR4SVk/view?usp=sharing)) zip file
+* Последняя версия [DspDump](https://github.com/Cruel/DspDump/releases)
 
 #### Инструкции
 
@@ -64,11 +63,12 @@ Screeninit включает экран до передачи управлени�
 12. Скопируй директорию `3DS` из архива EmuNAND9 в корень карты памяти
 13. Скопируй `EmuNAND9.bin` из архива EmuNAND9 в директорию `/luma/payloads/` на карте памяти
 14. В директории `/luma/payloads` переименуй `EmuNAND9.bin` в `y_EmuN9.bin`
-15. Скопируй `arm9loaderhax.bin` из архива Uncart в директорию `/luma/payloads/` на карте памяти
-16. **В директории `/luma/payloads` переименуй `arm9loaderhax.bin` в `x_Uncart.bin`**
+15. Скопируй `Decrypt9WIP.bin` в директорию `/luma/payloads/` на карте памяти
+16. В директории `/luma/payloads` переименуй `Decrypt9WIP.bin` в `x_Decrypt9WIP.bin`
 17. Скопируй `aeskeydb.bin` в корень карты памяти
-18. Скопируй `firmware.bin` из архива Luma3DS NTR Firmwareв директорию `/luma/` на карте памяти
-19. Скопируй `emuNAND_original.bin` и `emuNAND_original.bin.sha` из Секции II Части 4 в корень карты памяти
+18. Скопируй `DspDump.3dsx` в директорию `/3ds/` на карте памяти
+19. Скопируй `firmware.bin` из архива Luma3DS NTR Firmwareв директорию `/luma/` на карте памяти
+20. Скопируй `emuNAND_original.bin` и `emuNAND_original.bin.sha` из Секции II Части 4 в корень карты памяти
 
 ##### Секция II - Устанавливаем arm9loaderhax
 
@@ -134,8 +134,10 @@ Screeninit включает экран до передачи управлени�
 10. Найди `hblauncher_loader.cia` и нажми А, чтобы установить
 11. Найди `lumaupdate.cia` и нажми А для установки
 12. Нажми клавишу home, чтобы выйти на рабочий стол
-13. Запусти Homebrew Launcher с рабочего стола, чтобы убедитсья, что он работает
-14. Перезагрузись!
+13. Запусти Homebrew Launcher с рабочего стола
+14. Выбери "DSP Dump"
+15. Нажми Start, когда предложит, чтобы выйти
+16. Перезагрузись!
 
 Если всё прошло как планировалось, то мы получили arm9loaderhax, RedNAND был скопирован в SysNAND и у нас есть установщик CIA. HBL теперь запускается прямо с рабочего стола, а консоль автоматически заходит в CFW SysNAND.
 
@@ -144,7 +146,7 @@ Luma3DS теперь обновляется кнопкой А в Luma3DS Updater
 Теперь консоль запускается только с картой памяти.
 Консоль входит в CFW SysNAND при включении.
 Для входа в настройки Лумы нужно зажать Select.
-Для запуска Hourglass9 нужно нажать Start.
+Для запуска Decrypt9 нужно нажать Start.
 Для запуска EmuNAND9 нужно надать Y.
 Для запуска Uncart нужно надать X.
 
